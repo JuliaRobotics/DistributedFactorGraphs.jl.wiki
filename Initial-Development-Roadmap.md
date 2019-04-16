@@ -6,7 +6,7 @@
       - [ ] Implementation
       - [ ] Standardized test for an implementation of the interface
       - [ ] Documentation of methods and usage
-    - [ ] [Definition of a common DFGVariable and DFGFactor for all our applications](](https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF))
+    - [ ] [Definition of a common DFGVariable and DFGFactor for all our applications](https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF)
       - [ ] What is first-class citizen of DFGVariable? (e.g. label, tags, keyed estimates, timestamp)
       - [ ] What is used by solver and should optionally be pulled? (e.g. VariableNodeData)
       - [ ] What is used by users but is only pulled on demand? (e.g. smalldata, bigdata)
