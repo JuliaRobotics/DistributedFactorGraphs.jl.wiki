@@ -4,7 +4,7 @@
   - [ ] now solve graph efficiently local or cloud,
   - [ ] how to push solve results back?
 - [ ] Next, small data, big data.
-  - [ ] Arena
+  - [ ] Arena example
   - [ ] More general separation of concerns
 - [ ] Also remember mirroring.
 
