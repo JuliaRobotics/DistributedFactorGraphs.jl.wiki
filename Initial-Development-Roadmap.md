@@ -4,6 +4,8 @@
   - [ ] now solve graph efficiently local or cloud,
   - [ ] how to push solve results back?
 - [ ] Next, small data, big data.
+  - [ ] Arena
+  - [ ] More general separation of concerns
 - [ ] Also remember mirroring.
 
 ## Fundamental Data elements in DFG objects
