@@ -3,7 +3,7 @@
 - [ ] Satisfy [IIF solver requirements, v0.7.x/v0.8.x](https://github.com/JuliaRobotics/IncrementalInference.jl/wiki/DFG-integration-roadmap-IIF-v0.6-----0.8)
   - [ ] Part 1: Solving graph efficiently local or cloud with one shared interface
     - [ ] In-memory implementation of common interface using skeleton variables and factors
-      - [ ] Implementation
+      - [x] Implementation
       - [ ] Standardized test for an implementation of the interface
       - [ ] Documentation of methods and usage
     - [ ] [Definition of a common DFGVariable and DFGFactor for all our applications](https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF)
