@@ -6,7 +6,7 @@
       - [x] Implementation
       - [x] Standardized test for an implementation of the interface
       - [x] Documentation of methods and usage
-    - [ ] Visualization extensions for viewing factor graphs (copy from IIF)
+    - [x] Visualization extensions for viewing factor graphs (copy from IIF)
     - [ ] [Definition of a common DFGVariable and DFGFactor for all our applications](https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF)
       - [ ] What is first-class citizen of DFGVariable? (e.g. label, tags, keyed estimates, timestamp)
       - [ ] What is used by solver and should optionally be pulled? (e.g. VariableNodeData)
