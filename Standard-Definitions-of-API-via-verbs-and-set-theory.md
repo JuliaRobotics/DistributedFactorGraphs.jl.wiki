@@ -11,7 +11,9 @@ Thinking out load, we can then define standard verbs and nouns (thats nothing ne
 
 ### Standard Definitions
 
-functions are `verbNoun[Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
+**Please** edit and add definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.
+
+Functions are suggested as `verbNoun[Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
 
 **verb**
 - `get`: accessor to get memory for field of struct.
@@ -53,8 +55,6 @@ Further suggestion that for accessors, Nouns follow the same fieldnames as in st
 - `Mean` / `Max` / `Modes` / `Suggested`
 
 **Remember** normal Julia convention of any function that will update values in the argument references have suffix `!` -- e.g. `setTimestamp!`.
-
-**Please** edit and add any we can think of here --  to copy paste to general documentation from here.
 
 # References
 
