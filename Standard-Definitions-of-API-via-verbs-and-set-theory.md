@@ -51,7 +51,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `Neighbors`
 - `Prior`/`Priors`
 - `Softtype` - <: InferenceVariable
-  - getSofttype returns Symbol, other drivers return full type.
+  - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `softtype` as hydrated object.
 
 Further suggestion that for accessors, Nouns follow the same fieldnames as in structs as much as possible https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/230#discussion_r356135087.
 
