@@ -1,0 +1,57 @@
+### Usage Example
+
+Guess we should compile a more standard language here -- something that is consistent and user guesses should be right as frequently as possible.  Perhaps functions are aways  `verbNoun[Special]`:
+-  `getVariable`, `getVariableIds`, `getLabel(<:AbstractVariable)`
+- `getMarginalBelief(<:AbstractDFG, ::Symbol)`
+  - RESOLVE `getMarginalPPE(...)` vs `getVariablePPE`, but both probably fine too.
+- `isInitialized!`, `findVariableNearTimestamp`, `findFactorNearTimestamp`
+  - RESOLVE `isVariableSolving(..)` vs `isSolveInProgress(..)`
+
+Thinking out load, we can then define standard verbs and nouns (thats nothing new) but then populate the matrix between them as is sensible.
+
+### Standard Definitions
+
+functions are `verbNoun[Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
+
+**verb**
+- `get`: accessor to get memory for field of struct.
+- `set`: set new memory location for field of struct (mutables).
+- `find`: perform calculations to find something.
+- `has`: similar to exist.
+- `is`
+- `list` / `ls` / `lsf`
+- `build`
+- `solve`
+- `add`
+- `append`
+- `calc`
+- `draw`
+- `plot`
+- `accumulate`
+- `duplicate` / `clone`
+- `merge`
+- `update`
+
+**Noun**
+- `Variable`
+- `Factor`
+- `Timestamp` / `Tags`
+- `Initialized`
+- `Marginalized`
+- `Solved`
+- `Solvable`
+- `Tree`
+- `Graph`
+- `PPE`
+- `Neighbors`
+- `Prior`/`Priors`
+
+Further suggestion that for accessors, Nouns follow the same fieldnames as in structs as much as possible https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/230#discussion_r356135087.
+
+**Special**
+- `Parametric`
+- `Mean` / `Max` / `Modes` / `Suggested`
+
+**Remember** normal Julia convention of any function that will update values in the argument references have suffix `!` -- e.g. `setTimestamp!`.
+
+**Please** edit and add any we can think of here --  to copy paste to general documentation from here.
