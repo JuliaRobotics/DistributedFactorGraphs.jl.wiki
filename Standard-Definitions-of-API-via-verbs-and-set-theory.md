@@ -20,6 +20,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `set`: set new memory location for field of struct (mutables).
 - `find`: perform calculations to find something.
 - `has`: similar to exist.
+- `exist[s]`: return `::Bool` on whether an individual element exists inside the given collection object.
 - `is`
 - `list` / `ls` / `lsf`
 - `build`
