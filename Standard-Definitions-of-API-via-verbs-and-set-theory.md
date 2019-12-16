@@ -24,18 +24,18 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `is`
 - `list` / `ls` / `lsf`
 - `build`
-- `solve`
 - `add`
 - `append`
-- `calc`
-- `draw`
-- `plot`
-- `show`
 - `accumulate`
 - `duplicate` / `clone`
 - `merge`
 - `update`
 - `join`: Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
+- `solve`
+- `calc`
+- `draw`
+- `plot`
+- `show`
 
 **Noun**
 - `Variable`
