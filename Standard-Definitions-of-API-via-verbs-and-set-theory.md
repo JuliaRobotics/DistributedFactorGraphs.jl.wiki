@@ -55,3 +55,8 @@ Further suggestion that for accessors, Nouns follow the same fieldnames as in st
 **Remember** normal Julia convention of any function that will update values in the argument references have suffix `!` -- e.g. `setTimestamp!`.
 
 **Please** edit and add any we can think of here --  to copy paste to general documentation from here.
+
+# References
+
+- [DFG #232](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/232)
+- [DFG #182](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182)
