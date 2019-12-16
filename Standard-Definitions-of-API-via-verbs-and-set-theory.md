@@ -33,6 +33,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `duplicate` / `clone`
 - `merge`
 - `update`
+- `join`: Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
 
 **Noun**
 - `Variable`
