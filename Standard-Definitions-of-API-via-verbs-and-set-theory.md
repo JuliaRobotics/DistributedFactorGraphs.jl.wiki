@@ -51,15 +51,16 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `Neighbors`
 - `Prior`/`Priors`
 - `Softtype` - <: InferenceVariable
-  - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `softtype` as hydrated object.
-
-Further suggestion that for accessors, Nouns follow the same fieldnames as in structs as much as possible https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/230#discussion_r356135087.
+  - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `softtype` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
 
 **Special**
 - `Parametric`
 - `Mean` / `Max` / `Modes` / `Suggested`
 
-**Remember** normal Julia convention of any function that will update values in the argument references have suffix `!` -- e.g. `setTimestamp!`.
+## Additional Requirements
+
+- Suggested that for accessors, Nouns follow the same fieldnames as in structs as much as possible https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/230#discussion_r356135087.
+- **Remember** normal Julia convention of any function that will update values in the argument references have suffix `!` -- e.g. `setTimestamp!`.
 
 # References
 
