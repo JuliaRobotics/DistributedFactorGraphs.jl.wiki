@@ -47,6 +47,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `PPE`
 - `Neighbors`
 - `Prior`/`Priors`
+- `Softtype` - Full inferencetype
 
 Further suggestion that for accessors, Nouns follow the same fieldnames as in structs as much as possible https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/pull/230#discussion_r356135087.
 
