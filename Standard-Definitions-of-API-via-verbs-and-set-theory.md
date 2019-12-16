@@ -58,5 +58,5 @@ Further suggestion that for accessors, Nouns follow the same fieldnames as in st
 
 # References
 
-- [DFG #232](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/232)
-- [DFG #182](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182)
+- [DFG #232: [API] request name changes timestamp / tags -> getTimestamp/getTags](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/232)
+- [DFG #182: Standardize graph CRUD API for update/merge/union](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182)
