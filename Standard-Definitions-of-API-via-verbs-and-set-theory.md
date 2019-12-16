@@ -29,6 +29,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `calc`
 - `draw`
 - `plot`
+- `show`
 - `accumulate`
 - `duplicate` / `clone`
 - `merge`
