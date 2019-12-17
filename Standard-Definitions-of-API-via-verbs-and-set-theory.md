@@ -90,9 +90,9 @@ API Philosophy:
 
 ## Operations on the Graph
 
-The graph currently works on a CRUD model.
+The graph currently works on a CRUD model - addVariable, getVariable, updateVariable, deleteVariable, ls.
 
-## Operations on the Variables
+## Operations on the Graph Elements
 
 First-class structure:
  - solvable
