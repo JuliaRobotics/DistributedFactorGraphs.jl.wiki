@@ -102,15 +102,15 @@ The graph currently works on a CRUD model - addVariable!, getVariable, updateVar
 
 First-class structure:
 - label and timestamp (immutable properties)
- - `getLabel(variable/factor) and getTimestamp(variable/factor)` both just return x.label and x.timestamp respectively
- - `setLabel(dfg, variable/factor, newlabel)` and `setTimestamp(dfg, variable/factor, newtimestamp)` both replace the complete variable or factor in the graph and return the new element.
+  - `getLabel(variable/factor) and getTimestamp(variable/factor)` both just return x.label and x.timestamp respectively
+  - `setLabel(dfg, variable/factor, newlabel)` and `setTimestamp(dfg, variable/factor, newtimestamp)` both replace the complete variable or factor in the graph and return the new element.
 - solvable
- - `getSolvable(variable/factor)` and `setSolvable(variable/factor)` get/update a mutable dictionary of node properties.
+  - `getSolvable(variable/factor)` and `setSolvable(variable/factor)` get/update a mutable dictionary of node properties.
 - tags (mutable list property for Summary and Variable types, not skeleton) [TBD - this is technically a list, so little strange] 
- - `getTags(variable/factor)` returns element.tags.
- - `addTags(variable/factor, tags)` adds the tags if they don't exist (permissive add)
- - `deleteTags(variable/factor, tags` removes the tags if they exist (permissive delete)
- - `setTags(variable/factor, tags)` sets the tags to the provided list [optional method, maybe for backward compatibility]
+  - `getTags(variable/factor)` returns element.tags.
+  - `addTags(variable/factor, tags)` adds the tags if they don't exist (permissive add)
+  - `deleteTags(variable/factor, tags` removes the tags if they exist (permissive delete)
+  - `setTags(variable/factor, tags)` sets the tags to the provided list [optional method, maybe for backward compatibility]
 
 This is all the primary elements of all nodes. Beyond this are properties of each variable or factor:
 
