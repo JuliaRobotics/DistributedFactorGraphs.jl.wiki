@@ -69,38 +69,55 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 
 -------------------
 
-[Draft]
+
 
 # 
 
 API Philosophy:
 
 - Everything is passed by reference, unless it cannot be (e.g a DFGVariable from CloudDFG)
-  - The effect of this is if I update solver data, or a property on a returned DFGVariable, it will update directly in the graph. CGDFG is exception.
-  - Another effect of this is that as a user I don't need set operators. E.g. I can work with DFGVariable.tags as I like, and the set operators are just for convenience (the graph is updated in place and I don't need to explictly set the variable back into the graph for the tag update to be applied). An exception to this is label and timestamp as they are first-class citizens of the variable.
+  - The effect of this is if I update solver data, or a property on a returned DFGVariable, it will update directly in the graph. The CloudGraphs driver is exception.
+  - Another effect of this is that as a user I don't need set operators. E.g. I can work with DFGVariable.tags as I like, and the set operators are just for convenience (the graph is updated in place and I don't need to explictly set the variable back into the graph for the tag update to be applied). An exception to this is label and timestamp as they are first-class citizens of the variable - they require that a new variable or factor is created to perform the update.
 - Increasing levels provide increasing levels of detail (e.g. for a variable - level 0 = DFGSkeleton = label+tag. Level 4 = everything and big data).
-- First class structures (i.e. DFGVariable/DFGFactor) are immutable (I'm still not convinced this is necessary, but going with it for now)
+- Primary structures (i.e. DFGVariable/DFGFactor) are immutable (I'm still not convinced this is necessary, but going with it for now)
   - The effect of this is properties on first-class structure (label, timestamp) cannot be updated in place and require the variable is removed/re-added for the update to work
+- Get operators (getters) generally exist for two reasons - either the property does not exist in the inner structure (e.g. getEstimateDict) or we are concerned the property name may change.  
+- Set operators (setters) generally exist for three reasons - either the structure is immutable (e.g. timestamp and label), there is logic underneath the set, or you have a copy of the datastructure and want to set it back in the graph.
+- We generally recommend using the getters and setters if they exist
 
 ## Terminology
 
-- First-class structure - these are the root structures in the graph, i.e.
+- Primary structures - these are the root structures in the factor graph:
   - Variables: SkeletonDFGVariable, DFGVariableSummary, DFGVariable
   - Factors: SkeletonDFGFactor, DFGFactorSummary, DFGFactor
 
 ## Operations on the Graph
 
-The graph currently works on a CRUD model - addVariable, getVariable, updateVariable, deleteVariable, ls.
+The graph currently works on a CRUD model - addVariable!, getVariable, updateVariable!, deleteVariable!, ls.
+- They return either the updated/retrieve structure, nothing if it cannot be found, or an exception if there was an underlying error (e.g. communication failure).
+- add* will add it if it doesn't exist and return nothing if it already exists (strict add)
+- update* will update an existing entry, and add if it doesn't exist (permissive update)
 
 ## Operations on the Graph Elements
 
 First-class structure:
- - solvable
- - label and timestamp
+- label and timestamp (immutable properties)
+ - `getLabel(variable/factor) and getTimestamp(variable/factor)` both just return x.label and x.timestamp respectively
+ - `setLabel(dfg, variable/factor, newlabel)` and `setTimestamp(dfg, variable/factor, newtimestamp)` both replace the complete variable or factor in the graph and return the new element.
+- solvable
+ - `getSolvable(variable/factor)` and `setSolvable(variable/factor)` get/update a mutable dictionary of node properties.
+
+This is all the primary elements of all nodes. Beyond this are properties of each variable or factor:
 
 Elements:
- - solverDataDict
- - bigDataEntries
- - Smalldata
+- solverDataDict
+- bigDataEntries
+- Smalldata
 
-[WIP]
+Functions Common to all Graph Types:
+- Existence: `exists(dfg, Union{Symbol, DFGNode})::Bool`
+- Connectivity checks: `isFullyConnected(dfg)::Bool` and `hasOrphans(dfg)::Bool`
+- 
+### Find Functions
+- findClosestTimestamp
+- findVariableNearTimestamp
