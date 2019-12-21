@@ -73,6 +73,9 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 
 # DFG Design
 
+Couple notes:
+- Things that are dictionaries (e.g. variables/factors, estimates) I'm just assuming we're using add/update/delete/list. This is 
+
 ## General API Philosophy
 
 - Everything is passed by reference, unless it cannot be (e.g a DFGVariable from CloudDFG)
@@ -97,10 +100,13 @@ The graph currently works on a CRUD model - addVariable!, getVariable, updateVar
 - They return either the updated/retrieve structure, nothing if it cannot be found, or an exception if there was an underlying error (e.g. communication failure).
 - add* will add it if it doesn't exist and return nothing if it already exists (strict add)
 - update* will update an existing entry, and add if it doesn't exist (permissive update)
+  - As far as I can tell this would be best to do a merge update for all fields in the object (e.g. tags, solverDataDict, etc.) so that you can use it in conjunction with `getVariable(dfg, :a, :parametric)` to work only against the parametric solver dictionary. I know we called this mergeUpdate, but it's overly wordy so as long as the functionality is understood, we can just say update is a merge update. 
+  - To separate the functionality, I suggest a `setVariable()` that does a complete overwrite. 
+- `getVariable` or `getFactor` have the option to get a specific solver key, which will return only that subset of solver data and estimates. 
 
 ## Operations on the Graph Elements
 
-First-class structure:
+Primary structure for all nodes:
 - label and timestamp (immutable properties)
   - `getLabel(variable/factor) and getTimestamp(variable/factor)` both just return x.label and x.timestamp respectively
   - `setLabel(dfg, variable/factor, newlabel)` and `setTimestamp(dfg, variable/factor, newtimestamp)` both replace the complete variable or factor in the graph and return the new element.
@@ -111,6 +117,12 @@ First-class structure:
   - `addTags(variable/factor, tags)` adds the tags if they don't exist (permissive add)
   - `deleteTags(variable/factor, tags` removes the tags if they exist (permissive delete)
   - `setTags(variable/factor, tags)` sets the tags to the provided list [optional method, maybe for backward compatibility]
+
+Primary structure for variables:
+- [TBD] `getSofttype(dfg, variable)` returns the softtype (<: InferenceVariable) for the variable
+
+Primary structure for factors:
+- None
 
 This is all the primary elements of all nodes. Beyond this are properties of each variable or factor:
 
