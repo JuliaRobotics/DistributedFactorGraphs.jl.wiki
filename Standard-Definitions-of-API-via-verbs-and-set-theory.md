@@ -69,17 +69,17 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 
 -------------------
 
+[WIP]
 
+# DFG Design
 
-# 
-
-API Philosophy:
+## General API Philosophy
 
 - Everything is passed by reference, unless it cannot be (e.g a DFGVariable from CloudDFG)
   - The effect of this is if I update solver data, or a property on a returned DFGVariable, it will update directly in the graph. The CloudGraphs driver is exception.
   - Another effect of this is that as a user I don't need set operators. E.g. I can work with DFGVariable.tags as I like, and the set operators are just for convenience (the graph is updated in place and I don't need to explictly set the variable back into the graph for the tag update to be applied). An exception to this is label and timestamp as they are first-class citizens of the variable - they require that a new variable or factor is created to perform the update.
 - Increasing levels provide increasing levels of detail (e.g. for a variable - level 0 = DFGSkeleton = label+tag. Level 4 = everything and big data).
-- Primary structures (i.e. DFGVariable/DFGFactor) are immutable (I'm still not convinced this is necessary, but going with it for now)
+- Primary structures (i.e. DFGVariable/DFGFactor) are immutable (I'm still not convinced this is necessary for performance, but going with it for now [would like to see a performance test]. It does help with good practices though)
   - The effect of this is properties on first-class structure (label, timestamp) cannot be updated in place and require the variable is removed/re-added for the update to work
 - Get operators (getters) generally exist for two reasons - either the property does not exist in the inner structure (e.g. getEstimateDict) or we are concerned the property name may change.  
 - Set operators (setters) generally exist for three reasons - either the structure is immutable (e.g. timestamp and label), there is logic underneath the set, or you have a copy of the datastructure and want to set it back in the graph.
@@ -106,8 +106,23 @@ First-class structure:
  - `setLabel(dfg, variable/factor, newlabel)` and `setTimestamp(dfg, variable/factor, newtimestamp)` both replace the complete variable or factor in the graph and return the new element.
 - solvable
  - `getSolvable(variable/factor)` and `setSolvable(variable/factor)` get/update a mutable dictionary of node properties.
+- tags (mutable list property for Summary and Variable types, not skeleton) [TBD - this is technically a list, so little strange] 
+ - `getTags(variable/factor)` returns element.tags.
+ - `addTags(variable/factor, tags)` adds the tags if they don't exist (permissive add)
+ - `deleteTags(variable/factor, tags` removes the tags if they exist (permissive delete)
+ - `setTags(variable/factor, tags)` sets the tags to the provided list [optional method, maybe for backward compatibility]
 
 This is all the primary elements of all nodes. Beyond this are properties of each variable or factor:
+
+### Estimate Data
+
+
+### Solver Data
+
+### Big Data
+
+### Small Data
+
 
 Elements:
 - solverDataDict
