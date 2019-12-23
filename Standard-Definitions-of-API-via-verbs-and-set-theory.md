@@ -152,3 +152,4 @@ Functions Common to all Graph Types:
 ### Find Functions
 - `findClosestTimestamp`
 - `findVariableNearTimestamp`
+...
