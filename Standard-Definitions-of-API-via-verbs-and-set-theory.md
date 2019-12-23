@@ -1,13 +1,3 @@
-### Usage Example
-
-Guess we should compile a more standard language here -- something that is consistent and user guesses should be right as frequently as possible.  Perhaps functions are aways  `verbNoun[Special]`:
--  `getVariable`, `getVariableIds`, `getLabel(<:AbstractVariable)`
-- `getMarginalBelief(<:AbstractDFG, ::Symbol)`
-  - RESOLVE `getMarginalPPE(...)` vs `getVariablePPE`, but both probably fine too.
-- `isInitialized!`, `findVariableNearTimestamp`, `findFactorNearTimestamp`
-  - RESOLVE `isVariableSolving(..)` vs `isSolveInProgress(..)`
-
-Thinking out load, we can then define standard verbs and nouns (thats nothing new) but then populate the matrix between them as is sensible.
 
 ### Standard Definitions
 
@@ -58,6 +48,17 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 **Special**
 - `Parametric`
 - `Mean` / `Max` / `Modes` / `Suggested`
+
+### Usage Example
+
+Guess we should compile a more standard language here -- something that is consistent and user guesses should be right as frequently as possible.  Perhaps functions are aways  `verbNoun[Special]`:
+-  `getVariable`, `getVariableIds`, `getLabel(<:AbstractVariable)`
+- `getMarginalBelief(<:AbstractDFG, ::Symbol)`
+  - RESOLVE `getMarginalPPE(...)` vs `getVariablePPE`, but both probably fine too.
+- `isInitialized!`, `findVariableNearTimestamp`, `findFactorNearTimestamp`
+  - RESOLVE `isVariableSolving(..)` vs `isSolveInProgress(..)`
+
+Can define standard verbs and nouns and populate the matrix between them as where sensible.
 
 ## Additional Requirements
 
