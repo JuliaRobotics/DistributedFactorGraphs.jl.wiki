@@ -133,15 +133,15 @@ Dictionary with operators. Update is permissive (updates what it has, i.e. merge
 
 ### Solver Data
 
-Dictionary with operators. Update is permissive (updates what it has, i.e. merge.
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge).
 
 ### Big Data
 
-Dictionary with operators. Update is permissive (updates what it has, i.e. merge.
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge).
 
 ### Small Data
 
-Dictionary with operators. Update is permissive (updates what it has, i.e. merge.
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge).
 
 ## Functions 
 
@@ -150,5 +150,5 @@ Functions Common to all Graph Types:
 - Connectivity checks: `isFullyConnected(dfg)::Bool` and `hasOrphans(dfg)::Bool`
 - 
 ### Find Functions
-- findClosestTimestamp
-- findVariableNearTimestamp
+- `findClosestTimestamp`
+- `findVariableNearTimestamp`
