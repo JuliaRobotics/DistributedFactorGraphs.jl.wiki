@@ -36,6 +36,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `draw`
 - `plot`
 - `show`
+- `print`
 
 **Noun**
 - `Variable`
@@ -48,6 +49,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `Tree`
 - `Graph`
 - `PPE`
+- `Statistics`/`Stats`
 - `Neighbors`
 - `Prior`/`Priors`
 - `Softtype` - <: InferenceVariable
