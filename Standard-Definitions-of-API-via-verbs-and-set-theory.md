@@ -1,3 +1,6 @@
+# PURPOSE
+
+To avoid miscommunication, suggestion is for single sentence definitions of verbs and Nouns and stop.  We all get on a call after and vote to ratify, that will be API definition for v1.0.  Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is API v1.0 will be LTS.
 
 ### Standard Definitions
 
