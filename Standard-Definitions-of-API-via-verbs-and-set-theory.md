@@ -74,7 +74,14 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 # DFG Design
 
 Couple notes:
-- Things that are dictionaries (e.g. variables/factors, estimates) I'm just assuming we're using add/update/delete/list. This is 
+- Things that are dictionaries (e.g. variables/factors, estimates) I'm just assuming we're using add/update/delete/list. Similar to LightGraphs API. 
+- For lists (e.g. tags) we just use the same, except there is no update method. You can add and delete from the list. An optional extra is to include an update that actually sets the list with the given items.
+
+## Terminology
+
+- Primary structures - these are the root structures in the factor graph:
+  - Variables: SkeletonDFGVariable, DFGVariableSummary, DFGVariable
+  - Factors: SkeletonDFGFactor, DFGFactorSummary, DFGFactor
 
 ## General API Philosophy
 
@@ -86,13 +93,7 @@ Couple notes:
   - The effect of this is properties on first-class structure (label, timestamp) cannot be updated in place and require the variable is removed/re-added for the update to work
 - Get operators (getters) generally exist for two reasons - either the property does not exist in the inner structure (e.g. getEstimateDict) or we are concerned the property name may change.  
 - Set operators (setters) generally exist for three reasons - either the structure is immutable (e.g. timestamp and label), there is logic underneath the set, or you have a copy of the datastructure and want to set it back in the graph.
-- We generally recommend using the getters and setters if they exist
-
-## Terminology
-
-- Primary structures - these are the root structures in the factor graph:
-  - Variables: SkeletonDFGVariable, DFGVariableSummary, DFGVariable
-  - Factors: SkeletonDFGFactor, DFGFactorSummary, DFGFactor
+- We generally recommend using the getters and setters if they exist.
 
 ## Operations on the Graph
 
@@ -128,18 +129,21 @@ This is all the primary elements of all nodes. Beyond this are properties of eac
 
 ### Estimate Data
 
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge).
 
 ### Solver Data
 
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge.
+
 ### Big Data
+
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge.
 
 ### Small Data
 
+Dictionary with operators. Update is permissive (updates what it has, i.e. merge.
 
-Elements:
-- solverDataDict
-- bigDataEntries
-- Smalldata
+## Functions 
 
 Functions Common to all Graph Types:
 - Existence: `exists(dfg, Union{Symbol, DFGNode})::Bool`
