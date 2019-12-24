@@ -30,6 +30,7 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `plot`
 - `show`
 - `print`
+- `describe`
 
 **Noun**
 - `Variable`
