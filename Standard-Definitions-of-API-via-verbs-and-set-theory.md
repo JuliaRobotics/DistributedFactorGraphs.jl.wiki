@@ -78,15 +78,19 @@ Can define standard verbs and nouns and populate the matrix between them as wher
 
 [WIP]
 
+- SC - I'm going to move this to docs, using this as a place to formulate thoughts.
+
 # DFG Design
 
 Couple notes:
 - Things that are dictionaries (e.g. variables/factors, estimates) I'm just assuming we're using add/update/delete/list. Similar to LightGraphs API. 
   - &#x1F534; DF, i suggest we follow `verbNoun[Special]` for all functions.
+  - Yes, it would just be 4 verbs - add/update/delete/get.
 - For lists (e.g. tags) we just use the same, except there is no update method. You can add and delete from the list. An optional extra is to include an update that actually sets the list with the given items.
   - &#x1F534; DF,  suggest we follow `verbNoun[Special]` for all functions.
+  - SC, Yes, it would just be 4 verbs - add/delete/get.
 - &#x1F534; DF, while the design and API language are related, the API is a human consideration while the data design etc is a technology consideration.  
-
+  - SC, not sure what you mean by this, could you clarify?
 ## Terminology
 
 - Primary structures - these are the root structures in the factor graph:
@@ -104,11 +108,13 @@ Couple notes:
 - Primary structures (i.e. DFGVariable/DFGFactor) are immutable (I'm still not convinced this is necessary for performance, but going with it for now [would like to see a performance test]. It does help with good practices though)
   - The effect of this is properties on first-class structure (label, timestamp) cannot be updated in place and require the variable is removed/re-added for the update to work
     - &#x1F534; DF, adjacent to this discussion of how to use these fields is the design which are either `mutable` or `immutable`.  There are [strong reasons for working with `immutable` structures](https://docs.julialang.org/en/v1/manual/types/#Composite-Types-1), but part of the long term strategy not immediately required. 
+    - SC - Sure, I trust that you have read more on it and I see other benefits, but discussions about performance are very general, e.g. above article says "It can be more efficient."
 - Get operators (getters) generally exist for two reasons - either the property does not exist in the inner structure (e.g. getEstimateDict) or we are concerned the property name may change.  
 - Set operators (setters) generally exist for three reasons - either the structure is immutable (e.g. timestamp and label), there is logic underneath the set, or you have a copy of the datastructure and want to set it back in the graph.
   - &#x1F534; DF, as above, setters are a clear example of tension between Design and User API -- suggestion is to **FIRST** ratify the `verbNoun` definitions **BEFORE** trying to resolve both design and API challenges in a single discussion -- I strongly feel that the entire API should not follow from a design issue on setters.  In other words, we need to be precise about what `add/append/set/merge/union/push/put` means as a `verb`, which (i hope) will then result in us writing more than one function as a "setter".  I feel the word "setter" might over-simplify all issues relating to Design and API.  Julia itself is also finding it's way through this API business -- eg. `push[!]` on data containers like `Array/CircularBuffer`, but `put!` on others like `IOBuffer/Channel`.
 - We generally recommend using the getters and setters if they exist.
   - &#x1F534; DF, i recommend users refer to the API definitions to find the right* setter and see which options exist in different situations: `add/add!/push/push!/union/merge/set/put`.
+  - SC - Sure, so to address that here: I'm suggesting that we have 4 CRUD verbs (add, get (or list), update, delete) and a few periphery ones (draw, etc.). I don't see a need for more, honestly, at least for general graph operations (adding estimates, solves, etc.). We may need set operators (union, intersect, etc.) if we are combining graphs. 
 
 ## Operations on the Graph
 
