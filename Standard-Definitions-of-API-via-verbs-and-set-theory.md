@@ -8,29 +8,29 @@ To avoid miscommunication, suggestion is for single sentence definitions of verb
 
 Functions are suggested as `verbNoun[Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
 
-verb   | Definition
+
+
+
+### Action (**verb**)
+
+`verb` | Definition
 -------|---------------------------------------------
 `get`  | accessor to get memory for field of struct.
 `set`  | set new memory location for field of struct (mutables).
 `find` | perform calculations to find something.
+`has`  | similar to exist.
+`exist[s]` | return `::Bool` on whether an individual element exists inside the given collection object.
+`is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
+`list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
+`build` | Build a structure from readily available data.
+`add`  | Add new data to an existing data structure, similar to `push`.
+`push`/`push!` | tbd
+`append` |  tbd
+`accumulate` | tbd
+`duplicate` / `clone` | tbd
+`merge`  | tbd
+`update` | tbd
 
-
-**verb**
-- `get`: accessor to get memory for field of struct.
-- `set`: set new memory location for field of struct (mutables).
-- `find`: perform calculations to find something.
-- `has`: similar to exist.
-- `exist[s]`: return `::Bool` on whether an individual element exists inside the given collection object.
-- `is`: Open ended logic test returning `::Bool` based no the Noun and arguments.
-- `list` / `ls` / `lsf`: List the contents of an existing (composite) data container/object in an intelligent way.
-- `build`: Build a structure from readily available data.
-- `add`: Add new data to an existing data structure, similar to `push`.
-- `push`/`push!`
-- `append`
-- `accumulate`
-- `duplicate` / `clone`
-- `merge`
-- `update`
 - `join`: Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
 - `solve`: Perform inference operations, either through stochastic or parametric means.
 - `calc`: Perform calculation from readily available information, and usually smaller lighter computation. 
