@@ -39,9 +39,13 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 `print`  | print to console.
 `describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
 
-**Noun**
-- `Variable`
-- `Factor`
+### Object (**Noun**)
+
+`Noun`      | Definition
+------------|---------------------------------------------
+`Variable`  |
+`Factor`    |
+
 - `Timestamp` / `Tags`
 - `Initialized`
 - `Marginalized`
