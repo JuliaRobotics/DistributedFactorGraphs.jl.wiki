@@ -8,10 +8,10 @@ To avoid miscommunication, suggestion is for single sentence definitions of verb
 
 Functions are suggested as `verbNoun[Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
 
-----|---------------
-`get` | accessor to get memory for field of struct.
-`set` | set new memory location for field of struct (mutables).
-`find` | perform calculations to find something.
+|-------|---------------------------------------------|
+| `get` | accessor to get memory for field of struct. |
+| `set` | set new memory location for field of struct (mutables). |
+| `find` | perform calculations to find something. |
 
 
 **verb**
