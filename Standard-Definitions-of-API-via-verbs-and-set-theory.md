@@ -30,15 +30,14 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 `duplicate` / `clone` | tbd
 `merge`  | tbd
 `update` | tbd
-
-- `join`: Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
-- `solve`: Perform inference operations, either through stochastic or parametric means.
-- `calc`: Perform calculation from readily available information, and usually smaller lighter computation. 
-- `draw`: 3D drawing / visualization.
-- `plot`: 2D plots stacked together, such as top down XY, etc.
-- `show`: Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
-- `print`: print to console.
-- `describe`: more verbose description of a Noun or object, likely associated with output stream, default console.
+`join`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
+`solve`  | Perform inference operations, either through stochastic or parametric means.
+`calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
+`draw`   | 3D drawing / visualization.
+`plot`   | 2D plots stacked together, such as top down XY, etc.
+`show`   | Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
+`print`  | print to console.
+`describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
 
 **Noun**
 - `Variable`
