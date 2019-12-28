@@ -45,20 +45,21 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 ------------|---------------------------------------------
 `Variable`  |
 `Factor`    |
+`Timestamp` / `Tags` |
+`Initialized` |
+`Marginalized` |
+`Solved`    |
+`Solvable`  |
+`Tree`      |
+`Graph`     |
+`PPE`       | Parametric Point Estimates, a product derived the full marginal estimate of some variable. 
+`Statistics`/`Stats` |
+`Neighbors` |
+`Prior`/`Priors` |
+`Softtype` <: InferenceVariable |
 
-- `Timestamp` / `Tags`
-- `Initialized`
-- `Marginalized`
-- `Solved`
-- `Solvable`
-- `Tree`
-- `Graph`
-- `PPE`
-- `Statistics`/`Stats`
-- `Neighbors`
-- `Prior`/`Priors`
-- `Softtype` - <: InferenceVariable
-  - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `softtype` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
+Notes:
+- getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `softtype` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
 
 **Special**
 - `Parametric`
