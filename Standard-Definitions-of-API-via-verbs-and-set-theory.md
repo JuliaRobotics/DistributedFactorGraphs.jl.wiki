@@ -6,7 +6,7 @@ To avoid miscommunication, suggestion is for single sentence definitions of verb
 
 **Please** edit and add definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.
 
-Functions are suggested as `verbNoun[Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
+Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
 
 
 
