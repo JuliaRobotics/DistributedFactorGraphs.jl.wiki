@@ -14,23 +14,24 @@ Functions are suggested as `verbNoun[Special]`, which will allow us to easily wr
 - `find`: perform calculations to find something.
 - `has`: similar to exist.
 - `exist[s]`: return `::Bool` on whether an individual element exists inside the given collection object.
-- `is`
-- `list` / `ls` / `lsf`
-- `build`
-- `add`
+- `is`: Open ended logic test returning `::Bool` based no the Noun and arguments.
+- `list` / `ls` / `lsf`: List the contents of an existing (composite) data container/object in an intelligent way.
+- `build`: Build a structure from readily available data.
+- `add`: Add new data to an existing data structure, similar to `push`.
+- `push`/`push!`
 - `append`
 - `accumulate`
 - `duplicate` / `clone`
 - `merge`
 - `update`
 - `join`: Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
-- `solve`
-- `calc`
-- `draw`
-- `plot`
-- `show`
-- `print`
-- `describe`
+- `solve`: Perform inference operations, either through stochastic or parametric means.
+- `calc`: Perform calculation from readily available information, and usually smaller lighter computation. 
+- `draw`: 3D drawing / visualization.
+- `plot`: 2D plots stacked together, such as top down XY, etc.
+- `show`: Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
+- `print`: print to console.
+- `describe`: more verbose description of a Noun or object, likely associated with output stream, default console.
 
 **Noun**
 - `Variable`
