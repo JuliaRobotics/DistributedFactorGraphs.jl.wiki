@@ -41,8 +41,8 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `delete`  | remove key [and data] at a given key if it exist, return data
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
 `solve`  | Perform inference operations, either through stochastic or parametric means.
-`draw`   | 3D drawing / visualization.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
+`draw`   | 3D drawing / visualization.
 
 #### &#x1F534; Also possible (Using Base/Core Convention)
 
