@@ -31,18 +31,18 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `find` | perform calculations to find something.
 `has`  | similar to exist.
 `exist[s]` | return `::Bool` on whether an individual element exists inside the given collection object.
-`is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
-`delete`  | remove key [and data] at a given key if it exist, return data
-`calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
-`solve`  | Perform inference operations, either through stochastic or parametric means.
-`draw`   | 3D drawing / visualization.
-`plot`   | 2D plots stacked together, such as top down XY, etc.
+`is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `show`   | Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
 `print`  | print to console.
 `describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
 `length` | Return the number of elements in the collection
 `empty!` | Remove all elements from a collection
+`delete`  | remove key [and data] at a given key if it exist, return data
+`calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
+`solve`  | Perform inference operations, either through stochastic or parametric means.
+`draw`   | 3D drawing / visualization.
+`plot`   | 2D plots stacked together, such as top down XY, etc.
 
 #### &#x1F534; Also possible (Using Base/Core Convention)
 
