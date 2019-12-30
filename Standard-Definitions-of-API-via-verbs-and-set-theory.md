@@ -26,10 +26,12 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
 `build` | Build a structure from readily available data.
-`push`/`push!` | tbd <br> Similar to add (JT - I think only one of them (add or push) should be used)
+`push`/`push!` | &#x1F534; tbd <br> Similar to add (JT - I think only one of them (add or push) should be used)
 `append` |  Add the elements of collection 2 to the end of collection 1
-`accumulate` | tbd
-`duplicate` / `clone` | tbd <br> should we use copy/deepcopy
+`accumulate` | &#x1F534; tbd
+`duplicate` / `clone` | &#x1F534; tbd <br> should we use copy/deepcopy
+`copy`   | &#x1F534; tbd
+`deepcopy` | &#x1F534; tbd
 `merge`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
 `join`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
 `solve`  | Perform inference operations, either through stochastic or parametric means.
