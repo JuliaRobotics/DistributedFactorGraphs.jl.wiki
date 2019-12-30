@@ -41,11 +41,14 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `show`   | Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
 `print`  | print to console.
 `describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
-Also possible | getindex/setindex! I like the syntax <br> iterators 
-`getindex` | Retrieve the value(s) stored at the given key or index within a collection. The syntax a[i,j,...] is converted by the compiler to getindex(a, i, j, ...).
-`setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
 `length` | Return the number of elements in the collection
 `empty!` | Remove all elements from a collection
+
+#### Also possible (Using Base/Core Convention)
+
+           | getindex/setindex! I like the syntax -- i.e. iterators 
+`getindex` | Retrieve the value(s) stored at the given key or index within a collection. The syntax a[i,j,...] is converted by the compiler to getindex(a, i, j, ...).
+`setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
 
 ### Object (**Noun**)
 
