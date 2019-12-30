@@ -44,7 +44,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `length` | Return the number of elements in the collection
 `empty!` | Remove all elements from a collection
 
-#### Also possible (Using Base/Core Convention)
+#### &#x1F534; Also possible (Using Base/Core Convention)
 
 Proposal   | getindex/setindex! I like the syntax -- i.e. iterators 
 -----------|-------------------------------------------------------
