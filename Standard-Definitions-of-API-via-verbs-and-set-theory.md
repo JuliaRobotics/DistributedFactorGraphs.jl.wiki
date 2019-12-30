@@ -16,7 +16,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `verb` | Definition
 -------|---------------------------------------------
 `add`  | Add new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
-`push`/`push!` | &#x1F534; tbd <br> Similar to add (JT - I think only one of them (add or push) should be used) <br> DF, let's use `add` until a use-case for `push` comes along -- very likely to happen given *Distributed*FactorGraphs
+`push`/`push!` | &#x1F534; Reserved. (Similar to `add`, but other distributed cases likely)
 `get`  | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `update` | Update data at a given key if it exist, else `add`
 `delete`  | remove key [and data] at a given key if it exist, return data
