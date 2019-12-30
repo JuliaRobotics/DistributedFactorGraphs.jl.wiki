@@ -17,6 +17,14 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 -------|---------------------------------------------
 `add`  | Add new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
 `push`/`push!` | Reserved. (Similar to `add`, but other distributed cases likely)
+`append` |  Add the elements of collection 2 to the end of collection 1
+`accumulate` | &#x1F534; tbd
+`merge`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
+`join`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
+`build` | Build a structure from readily available data.
+`duplicate` / `clone` | &#x1F534; tbd <br> should we use copy/deepcopy
+`copy`   | &#x1F534; tbd
+`deepcopy` | &#x1F534; tbd
 `get`  | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `update` | Update data at a given key if it exist, else `add`
 `delete`  | remove key [and data] at a given key if it exist, return data
@@ -26,14 +34,6 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `exist[s]` | return `::Bool` on whether an individual element exists inside the given collection object.
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
-`build` | Build a structure from readily available data.
-`append` |  Add the elements of collection 2 to the end of collection 1
-`accumulate` | &#x1F534; tbd
-`duplicate` / `clone` | &#x1F534; tbd <br> should we use copy/deepcopy
-`copy`   | &#x1F534; tbd
-`deepcopy` | &#x1F534; tbd
-`merge`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
-`join`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
 `solve`  | Perform inference operations, either through stochastic or parametric means.
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
 `draw`   | 3D drawing / visualization.
