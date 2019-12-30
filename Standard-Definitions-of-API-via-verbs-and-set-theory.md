@@ -103,6 +103,7 @@ Can define standard verbs and nouns and populate the matrix between them as wher
 [WIP]
 
 - SC - I'm going to move this to docs, using this as a place to formulate thoughts.
+  - &#x1F534; DF, how about keeping this in a Tech Dev Wiki alongside API Spec Wiki?
 
 # DFG Design
 
