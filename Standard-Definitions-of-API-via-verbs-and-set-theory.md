@@ -16,6 +16,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `verb` | Definition
 -------|---------------------------------------------
 `add`  | Add new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
+`push`/`push!` | &#x1F534; tbd <br> Similar to add (JT - I think only one of them (add or push) should be used) <br> DF, let's use `add` until a use-case for `push` comes along -- very likely to happen given *Distributed*FactorGraphs
 `get`  | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `update` | Update data at a given key if it exist, else `add`
 `delete`  | remove key [and data] at a given key if it exist, return data
@@ -26,7 +27,6 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
 `build` | Build a structure from readily available data.
-`push`/`push!` | &#x1F534; tbd <br> Similar to add (JT - I think only one of them (add or push) should be used)
 `append` |  Add the elements of collection 2 to the end of collection 1
 `accumulate` | &#x1F534; tbd
 `duplicate` / `clone` | &#x1F534; tbd <br> should we use copy/deepcopy
