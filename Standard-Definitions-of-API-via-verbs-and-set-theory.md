@@ -46,7 +46,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 
 #### Also possible (Using Base/Core Convention)
 
-           | getindex/setindex! I like the syntax -- i.e. iterators 
+Proposal   | getindex/setindex! I like the syntax -- i.e. iterators 
 -----------|-------------------------------------------------------
 `getindex` | Retrieve the value(s) stored at the given key or index within a collection. The syntax a[i,j,...] is converted by the compiler to getindex(a, i, j, ...).
 `setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
