@@ -21,21 +21,21 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `accumulate` | &#x1F534; tbd
 `merge`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
 `join`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
-`build` | Build a structure from readily available data.
+`set`  | set new memory location for field of struct (mutables).
+`update` | Update data at a given key if it exist, else `add`
 `duplicate` / `clone` | &#x1F534; tbd <br> should we use copy/deepcopy
 `copy`   | &#x1F534; tbd
 `deepcopy` | &#x1F534; tbd
+`build` | Build a structure from readily available data.
 `get`  | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
-`update` | Update data at a given key if it exist, else `add`
-`delete`  | remove key [and data] at a given key if it exist, return data
-`set`  | set new memory location for field of struct (mutables).
 `find` | perform calculations to find something.
 `has`  | similar to exist.
 `exist[s]` | return `::Bool` on whether an individual element exists inside the given collection object.
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
-`solve`  | Perform inference operations, either through stochastic or parametric means.
+`delete`  | remove key [and data] at a given key if it exist, return data
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
+`solve`  | Perform inference operations, either through stochastic or parametric means.
 `draw`   | 3D drawing / visualization.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `show`   | Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
