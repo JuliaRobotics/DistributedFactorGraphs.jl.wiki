@@ -16,7 +16,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `verb` | Definition
 -------|---------------------------------------------
 `add`  | Add new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
-`push`/`push!` | Reserved. (Similar to `add`, but other distributed cases likely)
+`push`/`push*!` | Reserved. (Similar to `add`, but other distributed cases likely)
 `append` |  Add the elements of collection 2 to the end of collection 1
 `accumulate` | &#x1F534; tbd
 `merge`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
@@ -37,7 +37,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `print`  | print to console.
 `describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
 `length` | Return the number of elements in the collection
-`empty!` | Remove all elements from a collection
+`empty*!` | Remove all elements from a collection
 `delete`  | remove key [and data] at a given key if it exist, return data
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
 `solve`  | Perform inference operations, either through stochastic or parametric means.
