@@ -85,6 +85,7 @@ Guess we should compile a more standard language here -- something that is consi
   - RESOLVE `getMarginalPPE(...)` vs `getVariablePPE`, but both probably fine too.
 - `isInitialized!`, `findVariableNearTimestamp`, `findFactorNearTimestamp`
   - RESOLVE `isVariableSolving(..)` vs `isSolveInProgress(..)`
+  - I think that's my fault - generally we have used `is` prefix for boolean operators in Java. That is leading to confusion, it's just best to switch to `getVariableSolving`.
 
 Can define standard verbs and nouns and populate the matrix between them as where sensible.
 
@@ -116,6 +117,7 @@ Couple notes:
   - SC, Yes, it would just be 4 verbs - add/delete/get.
 - &#x1F534; DF, while the design and API language are related, the API is a human consideration while the data design etc is a technology consideration.  
   - SC, not sure what you mean by this, could you clarify?
+
 ## Terminology
 
 - Primary structures - these are the root structures in the factor graph:
