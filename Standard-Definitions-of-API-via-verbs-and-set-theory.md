@@ -75,7 +75,7 @@ Proposal   | getindex/setindex! I like the syntax -- i.e. iterators
 Notes:
 - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `getSofttype<:InferenceVariable` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
 
-**Special**
+### Adjective / Special
 - `Atomic`: Various multithreaded operations require atomic operations.
 - `Parametric`
 - `Mean` / `Max` / `Modes` / `Suggested`
