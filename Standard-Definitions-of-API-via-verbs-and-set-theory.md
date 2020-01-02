@@ -216,5 +216,6 @@ Functions Common to all Graph Types:
 - 
 ### Find Functions
 - `findClosestTimestamp`
+  - &#x1F534; DF, if we follow `verbNoun[Adjective]` closely this might become `findTimestampClosest`, although its probably not serious to define both in particular cases like this?
 - `findVariableNearTimestamp`
 ...
