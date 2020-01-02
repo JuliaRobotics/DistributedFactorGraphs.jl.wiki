@@ -80,6 +80,14 @@ Notes:
 - `Parametric`
 - `Mean` / `Max` / `Modes` / `Suggested`
 
+### Common Function Keyword-arguments
+
+`keyword`   | Definition
+------------|---------------------------------------------
+`tags`      | Metadata representing tags that help annotate a Noun object.
+`graphinit` | Initialize variables (maybe factors too) using distributed factor graph object.
+`treeinit`  | Initialize variables using Bayes/junction tree derived from distributed factor graph.
+
 ### Usage Example
 
 Guess we should compile a more standard language here -- something that is consistent and user guesses should be right as frequently as possible.  Perhaps functions are aways  `verbNoun[Special]`:
