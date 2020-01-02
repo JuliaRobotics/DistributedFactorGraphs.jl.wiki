@@ -58,6 +58,7 @@ Proposal   | getindex/setindex! I like the syntax -- i.e. iterators
 
 `Noun`      | Definition
 ------------|---------------------------------------------
+`Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
 `Variable`  |
 `Factor`    |
 `Timestamp` / `Tags` |
@@ -72,6 +73,9 @@ Proposal   | getindex/setindex! I like the syntax -- i.e. iterators
 `Neighbors` |
 `Prior`/`Priors` |
 `Softtype` <: InferenceVariable |
+`Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
+`Robot` | The unique identifier for each robot or device used.
+`User`  | A unique identifier for each user.
 
 Notes:
 - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `getSofttype<:InferenceVariable` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
