@@ -16,7 +16,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `verb` | Definition
 -------|---------------------------------------------
 `add`  | Add new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
-`append` |  Add the elements of collection 2 to the end of collection 1
+`append` |  Add the elements of collection `B` to the end of collection `A`.
 `push`/`push*!` | Reserved. (Similar to `add`, but other distributed cases likely)
 `set`  | set new memory location for field of struct (mutables).
 `update` | Update data at a given key if it exist, else `add`
