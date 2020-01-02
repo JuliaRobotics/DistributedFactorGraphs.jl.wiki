@@ -43,6 +43,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `accumulate` | Perform numerical computations from available data which tend to accumulate values a chain of some kind, likely used in helper functions to simplify or improve user experience with PPE results.
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
 `solve*!`  | Perform inference operations, either through stochastic or parametric means.
+`execute` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `draw`   | 3D drawing / visualization, &#x1F534; might include abstract visualization of graph topology.
 
