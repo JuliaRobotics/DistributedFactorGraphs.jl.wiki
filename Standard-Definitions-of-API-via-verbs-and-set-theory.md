@@ -35,7 +35,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `exist[s]` | return `::Bool` on whether an individual element exists inside the given collection object.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
-`show`   | Abstract show interface if no better description of visualization is available, such as `showTree`, `showGraph`.
+`show`   | Abstract show interface if no better description of visualization is available.
 `print`  | print to console.
 `describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
 `length` | Return the number of elements in the collection
@@ -44,7 +44,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
 `solve`  | Perform inference operations, either through stochastic or parametric means.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
-`draw`   | 3D drawing / visualization.
+`draw`   | 3D drawing / visualization, &#x1F534; might include abstract visualization of graph topology.
 
 #### &#x1F534; Also possible (Using Base/Core Convention)
 
