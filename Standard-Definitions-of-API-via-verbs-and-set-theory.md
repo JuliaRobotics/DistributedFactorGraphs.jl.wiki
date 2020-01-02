@@ -87,6 +87,7 @@ Notes:
 `tags`      | Metadata representing tags that help annotate a Noun object.
 `graphinit` | Initialize variables (maybe factors too) using distributed factor graph object.
 `treeinit`  | Initialize variables using Bayes/junction tree derived from distributed factor graph.
+`solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
 
 ### Usage Example
 
