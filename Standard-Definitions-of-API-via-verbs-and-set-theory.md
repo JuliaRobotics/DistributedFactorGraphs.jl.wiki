@@ -15,7 +15,6 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 
 `verb` | Definition
 -------|---------------------------------------------
-`accumulate` | &#x1F534; tbd
 `add`  | Add new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
 `append` |  Add the elements of collection 2 to the end of collection 1
 `push`/`push*!` | Reserved. (Similar to `add`, but other distributed cases likely)
@@ -41,6 +40,7 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `length` | Return the number of elements in the collection
 `empty*!` | Remove all elements from a collection
 `delete`  | remove key [and data] at a given key if it exist, return data
+`accumulate` | Perform numerical computations from available data which tend to accumulate values a chain of some kind, likely used in helper functions to simplify or improve user experience with PPE results.
 `calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
 `solve`  | Perform inference operations, either through stochastic or parametric means.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
