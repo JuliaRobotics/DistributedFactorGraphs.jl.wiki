@@ -81,9 +81,16 @@ Notes:
 - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `getSofttype<:InferenceVariable` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
 
 ### Adjective / Special
-- `Atomic`: Various multithreaded operations require atomic operations.
-- `Parametric`
-- `Mean` / `Max` / `Modes` / `Suggested`
+
+`Adjective` | Definition
+------------|---------------------------------------------
+`Type`      |
+`Atomic`    | Various multithreaded operations require atomic operations.
+`Parametric` |
+`Mean`      |
+`Max`       | 
+`Suggested` | 
+`Modes`     | 
 
 ### Common Function Keyword-arguments
 
