@@ -24,7 +24,8 @@ Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to
 `merge`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
 `union[!]`  | Combine distinct data from two or more collections/containers/graph of the same (or similar) types into one collection/container/graph of the particular but most similar type.
 `join`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
-`duplicate` / `clone` | &#x1F534; tbd <br> should we use copy/deepcopy
+`clone` | &#x1F534; tbd
+`duplicate` / `clone` | &#x1F534; tbd
 `copy`   | &#x1F534; tbd
 `deepcopy` | &#x1F534; tbd
 `build` | Build a structure from readily available data.
