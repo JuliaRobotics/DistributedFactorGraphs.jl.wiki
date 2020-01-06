@@ -1,15 +1,14 @@
 # PURPOSE
 
-To avoid miscommunication, suggestion is for single sentence definitions of verbs and Nouns and stop.  We all get on a call after and vote to ratify, that will be API definition for v1.0.  Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is API v1.0 will be LTS.
-
-### Standard Definitions
+Functions are suggested with standard structuer as 
+```
+verbNoun[Adjective]
+```
+which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective` are optional, and API is camelCase.  In rare cases it may be useful to have `verbNounNounAdjective`.
 
 **Please** edit and add definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.
 
-Functions are suggested as `verbNoun[Adjective/Special]`, which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings in case the rest of the docs are not up to scratch yet.
-
-
-
+Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is API v1.0 will be LTS.
 
 ### Action (**verb**)
 
