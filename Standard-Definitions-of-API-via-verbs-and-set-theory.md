@@ -59,7 +59,7 @@ Proposal   | getindex/setindex! I like the syntax -- i.e. iterators
 `Noun`      | Definition
 ------------|---------------------------------------------
 `Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
-`Variable`  |
+`Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
 `Factor`    |
 `Timestamp` / `Tags` |
 `Initialized` |
