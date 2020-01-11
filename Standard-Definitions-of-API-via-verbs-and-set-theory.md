@@ -60,8 +60,9 @@ Proposal   | getindex/setindex! I like the syntax -- i.e. iterators
 ------------|---------------------------------------------
 `Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
 `Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
-`Factor`    |
-`Timestamp` / `Tags` |
+`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.
+`Timestamp` |
+Tags |
 `Initialized` |
 `Marginalized` |
 `Solved`    |
