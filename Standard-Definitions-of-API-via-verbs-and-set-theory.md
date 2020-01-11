@@ -26,7 +26,7 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `duplicate` | &#x1F534; tbd
 `copy`   | &#x1F534; tbd
 `deepcopy` | &#x1F534; tbd
-`build` | Build a structure from readily available data.
+`build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
 `has`  | similar to exist.
@@ -40,7 +40,7 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `empty*!` | Remove all elements from a collection
 `delete`  | remove key [and data] at a given key if it exist, return data
 `accumulate` | Perform numerical computations from available data which tend to accumulate values a chain of some kind, likely used in helper functions to simplify or improve user experience with PPE results.
-`calc`   | Perform calculation from readily available information, and usually smaller lighter computation. 
+`calc`   | Perform calculations from readily available information, and usually smaller lighter numerical computations.
 `solve*!`  | Perform inference operations, either through stochastic or parametric means.
 `execute` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
