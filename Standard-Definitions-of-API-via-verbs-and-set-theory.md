@@ -2,7 +2,7 @@
 
 Functions are suggested with standard structuer as 
 ```
-verbNoun[Adjective][!](args, defaults=defaults; kwargs=defaults)
+verbNoun[Noun|Adjective][!](args, defaults=defaults; kwargs=defaults)
 ```
 which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective` are optional, and API is camelCase.  In rare cases it may be useful to have `verbNounNounAdjective`.  Exclamation [!] is optional at end of function to indicate---as is convention in Julia---that arguments might be updated (passed by reference) during the function call.
 
@@ -60,19 +60,19 @@ Proposal   | getindex/setindex! I like the syntax -- i.e. iterators
 ------------|---------------------------------------------
 `Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
 `Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
-`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.
-`Timestamp` |
-Tags |
-`Initialized` |
-`Marginalized` |
-`Solved`    |
+`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
+`Timestamp` | The best estimate of when an event occurred in real time.
+Tags | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
+`Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
+`Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
+`Solved`    | Whether a component contains numerical values following a successful solve action.
 `Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
-`Tree`      |
-`Graph`     |
+`Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
+`Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
 `PPE`       | Parametric Point Estimates, a product derived the full marginal estimate of some variable. 
 `Statistics`/`Stats` |
 `Neighbors` |
-`Prior`/`Priors` |
+`Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
 `Softtype` <: InferenceVariable |
 `Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
 `Robot` | The unique identifier for each robot or device used.
