@@ -24,8 +24,8 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `join*[!]`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
 `clone`  | &#x1F534; tbd
 `duplicate` | &#x1F534; tbd
-`copy`   | &#x1F534; tbd
-`deepcopy` | &#x1F534; tbd
+`copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
+`deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object. 
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
