@@ -39,10 +39,10 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `length` | Return the number of elements in the collection
 `empty*!` | Remove all elements from a collection
 `delete*!`  | remove key [and data] at a given key if it exist, return data
-`accumulate` | Perform numerical computations from available data which tend to accumulate values a chain of some kind, likely used in helper functions to simplify or improve user experience with PPE results.
+`accumulate*[!]` | Perform numerical computations from available data which tend to accumulate values a chain of some kind, likely used in helper functions to simplify or improve user experience with PPE results.
 `calc`   | Perform calculations from readily available information, and usually smaller lighter numerical computations.
 `solve*!`  | Perform inference operations, either through stochastic or parametric means.
-`execute` | Perform specified task, likely a point of no return.
+`execute*!` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `draw`   | 3D drawing / visualization, &#x1F534; might include abstract visualization of graph topology.
 `unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
