@@ -49,10 +49,24 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 
 #### &#x1F534; Also possible (Using Base/Core Convention)
 
-Proposal   | getindex/setindex! I like the syntax -- i.e. iterators 
+Proposal   | getindex/setindex! and iterators, I like the syntax
 -----------|-------------------------------------------------------
 `getindex` | Retrieve the value(s) stored at the given key or index within a collection. The syntax a[i,j,...] is converted by the compiler to getindex(a, i, j, ...).
 `setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
+iterators | The use of iterators and broadcasting
+
+JT Proposal &#x1F534;  
+When working with a field of a structure directly (in the Caesar ecosystem). I prefer the dot notation with `get/setproperty[!]` overloaded if needed.
+- It is easier to read and clearer that you are working with a reference:
+    - `val1 = mytype.a[1]` 
+    - `mytype.a[1] = val1 + 1`
+    - compared to: 
+    - `vals = getA(mytype)`
+    - `val1 = vals[1]`
+    - `vals[1] = val1 + 1`
+- Autocomplete. I'm lazy and can't remember method names. 
+
+We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
 
 ### Object (**Noun**)
 
