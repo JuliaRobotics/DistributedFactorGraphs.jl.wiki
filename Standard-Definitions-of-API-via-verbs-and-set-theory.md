@@ -64,7 +64,7 @@ When working with a field of a structure directly (in the Caesar ecosystem). I p
     - `vals = getA(mytype)`
     - `val1 = vals[1]`
     - `vals[1] = val1 + 1`
-      - &#x1F534; DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
+      - &#x1F534; DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned (and bullet below) there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
 - Autocomplete. I'm lazy and can't remember method names. 
 
 We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
