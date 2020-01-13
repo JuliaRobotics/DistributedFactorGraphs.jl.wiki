@@ -1,4 +1,4 @@
-# PURPOSE
+# Establishing The verbNoun Matrix
 
 Functions are suggested with standard structure: 
 ```
