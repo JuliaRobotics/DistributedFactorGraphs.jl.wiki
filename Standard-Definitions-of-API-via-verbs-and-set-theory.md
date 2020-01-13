@@ -1,6 +1,6 @@
 # PURPOSE
 
-Functions are suggested with standard structuer as 
+Functions are suggested with standard structure: 
 ```
 verbNoun[Noun|Adjective][!](args, defaults=defaults; kwargs=defaults)
 ```
