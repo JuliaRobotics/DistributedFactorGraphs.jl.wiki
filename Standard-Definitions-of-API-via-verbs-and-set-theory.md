@@ -30,7 +30,7 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
 `has`  | similar to exist.
-`exist[s]` | return `::Bool` on whether an individual element exists inside the given collection object.
+`exist` | return `::Bool` on whether an individual element exists inside the given collection object.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
 `show`   | Abstract show interface if no better description of visualization is available.
