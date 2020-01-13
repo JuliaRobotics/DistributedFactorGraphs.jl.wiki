@@ -55,7 +55,7 @@ Proposal   | getindex/setindex! and iterators, I like the syntax
 `setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
 iterators | The use of iterators and broadcasting
 
-#### JT Proposal;  
+#### JT Proposal
 When working with a field of a structure directly (in the Caesar ecosystem). I prefer the dot notation with `get/setproperty[!]` overloaded if needed.
 - It is easier to read and clearer that you are working with a reference:
     - `val1 = mytype.a[1]` 
@@ -64,7 +64,7 @@ When working with a field of a structure directly (in the Caesar ecosystem). I p
     - `vals = getA(mytype)`
     - `val1 = vals[1]`
     - `vals[1] = val1 + 1`
-      - &#x1F534 DF, I don't mind that much on the user side, but is slightly easier to modify the code of accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
+      - &#x1F534; DF, I don't mind that much on the user side, but is slightly easier to modify the code of accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
 - Autocomplete. I'm lazy and can't remember method names. 
 
 We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
