@@ -65,9 +65,32 @@ When working with a field of a structure directly (in the Caesar ecosystem). I p
     - `val1 = vals[1]`
     - `vals[1] = val1 + 1`
       - &#x1F534; DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned (and bullet below) there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
+JT - See code bellow as an example.
 - Autocomplete. I'm lazy and can't remember method names. 
 
 We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
+
+```julia
+struct MyType
+  new::Int
+end
+
+Base.propertynames(x::MyType, private::Bool=false) = private ? (:old, :new) : (:new,)
+
+Base.getproperty(x::MyType,f::Symbol) = begin
+    if f == :old
+      @warn "old is depricated, use new"
+      getfield(x, :new)
+    else
+      getfield(x,f)
+    end
+  end
+
+julia> MyType(5).old
+┌ Warning: old is depricated, use new
+└ @ Main untitled-69d23f940d4201fb549f03efe37c8103:11
+5
+```
 
 ### Object (**Noun**)
 
