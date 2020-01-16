@@ -24,8 +24,8 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `merge*[!]`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated).
 `union*[!]`  | Combine distinct data from two or more collections/containers/graph of the same (or similar) types into one collection/container/graph of the particular but most similar type.
 `join*[!]`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
-`clone`  | &#x1F534; tbd
-`duplicate` | &#x1F534; tbd
+`clone`  | Reserved, no immediate use defined.
+`duplicate` | Reserved, like to be used for shorttape, longtape duplication roles.
 `copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
 `deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object. 
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
@@ -48,7 +48,7 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `solve*!`  | Perform inference operations, either through stochastic or parametric means.
 `execute*!` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
-`draw`   | 3D drawing / visualization, &#x1F534; might include abstract visualization of graph topology.
+`draw`   | 3D drawing / visualization, may include abstract visualization of graph topology.
 `unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
 
 #### &#x1F534; Also possible (Using Base/Core Convention)
