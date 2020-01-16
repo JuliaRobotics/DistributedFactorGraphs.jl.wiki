@@ -4,7 +4,9 @@ Functions are suggested with standard structure:
 ```
 verbNoun[Noun|Adjective][!](args, defaults=defaults; kwargs=defaults)
 ```
-which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective`s are optional, and API is `camelCase`.  Exclamation [!] is optional at end of function to indicate---as is convention in Julia---that arguments might be updated (passed by reference) during the function call.
+which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective`s are optional, and API is `camelCase`.  
+
+Exclamation [`!`] is optional at end of function to indicate---as is convention in Julia---that arguments might be updated (passed by reference) during the function call.
 
 **Please** edit and add definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.
 
