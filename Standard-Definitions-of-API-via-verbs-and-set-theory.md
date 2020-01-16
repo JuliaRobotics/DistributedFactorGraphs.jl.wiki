@@ -29,7 +29,8 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
 `deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object. 
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
-`generate` | Generate a structure, likely not using (or requiring) too much other data.
+`generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
+`load`   | Load data from persistent storage, likely into some specialized data format.
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
 `has`  | similar to exist.
