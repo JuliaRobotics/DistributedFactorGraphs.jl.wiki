@@ -59,7 +59,54 @@ Proposal   | getindex/setindex! and iterators, I like the syntax
 `setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
 iterators | The use of iterators and broadcasting
 
-#### JT Proposal
+### **Noun** (Object)
+
+`Noun`      | Definition
+------------|---------------------------------------------
+`Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
+`Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
+`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
+`Timestamp` | The best estimate of when an event occurred in real time.
+`Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
+`Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
+`Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
+`Solved`    | Whether a component contains numerical values following a successful solve action.
+`Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
+`Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
+`Cliq/Clique` | &#x1F534; cliq or clique, should we make it consistent to one. A node in the tree
+`Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
+`PPE`       | Parametric Point Estimates, a product derived the full marginal estimate of some variable. 
+`Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
+`Neighbors` | Variables have factor neighbors andnvisa versa; while 2nd tier neighbors are of the same type, etc.
+`Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
+`Softtype` <: InferenceVariable | Variables also have type information which helps describe the manifolds and domains on which the variable exist.  Softtypes are not always stringently enforced.
+`Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
+`Robot` | The unique identifier for each robot or device used.
+`User`  | A unique identifier for each user.
+
+### Adjective / Special
+
+`Adjective` | Definition
+------------|---------------------------------------------
+`Type`      |
+`Atomic`    | Various multithreaded operations require atomic operations.
+`Parametric` |
+`Mean`      |
+`Max`       | 
+`Suggested` | 
+`Modes`     | 
+
+## Common Keyword-arguments
+
+`keyword`   | Definition
+------------|---------------------------------------------
+`tags`      | Metadata representing tags that help annotate a Noun object.
+`graphinit` | Initialize variables (maybe factors too) using distributed factor graph object.
+`treeinit`  | Initialize variables using Bayes/junction tree derived from distributed factor graph.
+
+
+
+### JT Proposal
 When working with a field of a structure directly (in the Caesar ecosystem). I prefer the dot notation with `get/setproperty[!]` overloaded if needed.
 - It is easier to read and clearer that you are working with a reference:
     - `val1 = mytype.a[1]` 
@@ -95,55 +142,10 @@ julia> MyType(5).old
 5
 ```
 
-### Object (**Noun**)
-
-`Noun`      | Definition
-------------|---------------------------------------------
-`Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
-`Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
-`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
-`Timestamp` | The best estimate of when an event occurred in real time.
-`Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
-`Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
-`Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
-`Solved`    | Whether a component contains numerical values following a successful solve action.
-`Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
-`Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
-`Cliq/Clique` | &#x1F534; cliq or clique, should we make it consistent to one. A node in the tree
-`Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
-`PPE`       | Parametric Point Estimates, a product derived the full marginal estimate of some variable. 
-`Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
-`Neighbors` | Variables have factor neighbors andnvisa versa; while 2nd tier neighbors are of the same type, etc.
-`Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
-`Softtype` <: InferenceVariable | Variables also have type information which helps describe the manifolds and domains on which the variable exist.  Softtypes are not always stringently enforced.
-`Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
-`Robot` | The unique identifier for each robot or device used.
-`User`  | A unique identifier for each user.
-
 Notes:
 - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `getSofttype<:InferenceVariable` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
 
-### Adjective / Special
-
-`Adjective` | Definition
-------------|---------------------------------------------
-`Type`      |
-`Atomic`    | Various multithreaded operations require atomic operations.
-`Parametric` |
-`Mean`      |
-`Max`       | 
-`Suggested` | 
-`Modes`     | 
-
-### Common Function Keyword-arguments
-
-`keyword`   | Definition
-------------|---------------------------------------------
-`tags`      | Metadata representing tags that help annotate a Noun object.
-`graphinit` | Initialize variables (maybe factors too) using distributed factor graph object.
-`treeinit`  | Initialize variables using Bayes/junction tree derived from distributed factor graph.
-
-### Usage Example
+# Usage Example
 
 Guess we should compile a more standard language here -- something that is consistent and user guesses should be right as frequently as possible.  Perhaps functions are aways  `verbNoun[Special]`:
 -  `getVariable`, `getVariableIds`, `getLabel(<:AbstractVariable)`
