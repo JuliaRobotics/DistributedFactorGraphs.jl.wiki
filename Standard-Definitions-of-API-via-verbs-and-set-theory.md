@@ -27,6 +27,7 @@ Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is
 `copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
 `deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object. 
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
+`generate` | Generate a structure, likely not using (or requiring) too much other data.
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
 `has`  | similar to exist.
@@ -65,7 +66,7 @@ When working with a field of a structure directly (in the Caesar ecosystem). I p
     - `val1 = vals[1]`
     - `vals[1] = val1 + 1`
       - &#x1F534; DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned (and bullet below) there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
-JT - See code bellow as an example.
+JT - See code below as an example.
 - Autocomplete. I'm lazy and can't remember method names. 
 
 We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
@@ -79,7 +80,7 @@ Base.propertynames(x::MyType, private::Bool=false) = private ? (:old, :new) : (:
 
 Base.getproperty(x::MyType,f::Symbol) = begin
     if f == :old
-      @warn "old is depricated, use new"
+      @warn "old is deprecated, use new"
       getfield(x, :new)
     else
       getfield(x,f)
@@ -87,7 +88,7 @@ Base.getproperty(x::MyType,f::Symbol) = begin
   end
 
 julia> MyType(5).old
-┌ Warning: old is depricated, use new
+┌ Warning: old is deprecated, use new
 └ @ Main untitled-69d23f940d4201fb549f03efe37c8103:11
 5
 ```
