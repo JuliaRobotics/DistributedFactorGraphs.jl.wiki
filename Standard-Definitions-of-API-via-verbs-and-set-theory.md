@@ -65,8 +65,7 @@ When working with a field of a structure directly (in the Caesar ecosystem). I p
     - `vals = getA(mytype)`
     - `val1 = vals[1]`
     - `vals[1] = val1 + 1`
-      - &#x1F534; DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  Recall you mentioned (and bullet below) there is another way to do a deprecation cycle with the fields directly, although I don't immediately see how to do that?
-JT - See code below as an example.
+      - DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  JT - See code below as an example for deprecation cycle.
 - Autocomplete. I'm lazy and can't remember method names. 
 
 We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
@@ -101,7 +100,7 @@ julia> MyType(5).old
 `Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
 `Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
 `Timestamp` | The best estimate of when an event occurred in real time.
-Tags | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
+`Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
 `Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
 `Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
 `Solved`    | Whether a component contains numerical values following a successful solve action.
