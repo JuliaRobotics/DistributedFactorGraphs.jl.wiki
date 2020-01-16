@@ -20,7 +20,7 @@ verbNoun(Noun::SomeType, ...)
 ```
 This could result in calls such as: 
 ```julia
-getBelief(::DFGVariable)
+getBelief(::DFGVariable) # as a shorthand version of getVariableBelief
 ```
 
 ### **verb** (Action)
