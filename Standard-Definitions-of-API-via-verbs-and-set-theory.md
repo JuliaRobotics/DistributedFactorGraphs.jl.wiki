@@ -1,7 +1,7 @@
 # Establishing The verbNoun Matrix
 
 Functions are suggested with standard structure: 
-```
+```julia
 verbNoun[Noun|Adjective][!](args, defaults=defaults; kwargs=defaults)
 ```
 which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective`s are optional, and API is `camelCase`.  
