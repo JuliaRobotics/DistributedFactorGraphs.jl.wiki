@@ -70,6 +70,8 @@ iterators | The use of iterators and broadcasting
 `Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
 `Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
 `Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
+`Marginal`  | The belief over specific dimensions only.
+`Belief`    | The probabilistic belief estimate (i.e. and approximate function) of a variable; might also imply measurement process belief is certain situations.
 `Solved`    | Whether a component contains numerical values following a successful solve action.
 `Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
 `Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
