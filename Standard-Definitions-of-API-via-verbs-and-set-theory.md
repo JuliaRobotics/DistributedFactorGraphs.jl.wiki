@@ -41,7 +41,8 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `clone`  | Reserved, no immediate use defined.
 `duplicate` | Reserved, like to be used for shorttape, longtape duplication roles.
 `copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
-`deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object. 
+`deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object.
+`view` | Like getindex, but returns a view into the parent instead of making a copy.
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
 `load`   | Load data from persistent storage, likely into some specialized data format.
