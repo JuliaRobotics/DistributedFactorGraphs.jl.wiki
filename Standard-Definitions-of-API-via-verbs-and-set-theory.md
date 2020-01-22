@@ -87,11 +87,11 @@ iterators | The use of iterators and broadcasting
 `Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
 `Marginal`  | The belief over specific dimensions only.
 `Belief`    | The probabilistic belief estimate (i.e. and approximate function) of a variable; might also imply measurement process belief is certain situations.
-`Estimate`  | See `Belief`; note that `Estimate` does in no way refer to `PPE`.  For parametric estimates see `PPE` exclusively.
+`Estimate`  | DO NOT USE.  See `Belief`; note that `Estimate` does in no way refer to `PPE`.  For parametric estimates see `PPE` exclusively.
 `Solved`    | Whether a component contains numerical values following a successful solve action.
 `Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
 `Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
-`Clique` | A node in the tree representing a subset of variables and factors from the factor graph, adhering to the chordal Bayes net property. <br> &#x1F534; `Cliq` or `Clique`, should it be consistent?  DF, vote yes for only `Clique` when used as a Noun, JT second for only one and happy with Clique as we write Variable and not Var.
+`Clique` | A node in the tree representing a subset of variables and factors from the factor graph, adhering to the chordal Bayes net property. <br> &#x1F534; `Cliq` will be deprecated in favor of `Clique`.
 `Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
 `PPE`       | Parametric Point Estimates, a product derived the full marginal estimate of some variable. 
 `Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
