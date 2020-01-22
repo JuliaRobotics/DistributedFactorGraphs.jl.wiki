@@ -26,7 +26,7 @@ getBelief(::DFGVariable) # as a shorthand version of getVariableBelief
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
 
 
-### **verb** (Action)
+# **verb** (Action)
 
 `verb` | Definition
 -------|---------------------------------------------
@@ -66,7 +66,7 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `draw`   | 3D drawing / visualization, may include abstract visualization of graph topology.
 `unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
 
-#### &#x1F534; Also possible (Using Base/Core Convention)
+### &#x1F534; Also possible (Using Base/Core Convention)
 
 Proposal   | getindex/setindex! and iterators, I like the syntax
 -----------|-------------------------------------------------------
@@ -74,7 +74,7 @@ Proposal   | getindex/setindex! and iterators, I like the syntax
 `setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
 iterators | The use of iterators and broadcasting
 
-### **Noun** (Object)
+# **Noun** (Object)
 
 `Noun`      | Definition
 ------------|---------------------------------------------
@@ -102,7 +102,7 @@ iterators | The use of iterators and broadcasting
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
 
-### Adjective / Special
+# **Adjective** (Special)
 
 `Adjective` | Definition
 ------------|---------------------------------------------
@@ -114,7 +114,7 @@ iterators | The use of iterators and broadcasting
 `Suggested` | 
 `Modes`     | 
 
-## Common Keyword-arguments
+# Common Keyword-arguments
 
 `keyword`   | Definition
 ------------|---------------------------------------------
