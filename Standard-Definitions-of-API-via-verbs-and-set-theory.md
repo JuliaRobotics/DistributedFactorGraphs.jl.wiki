@@ -46,7 +46,7 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
 `load`   | Load data from persistent storage, likely into some specialized data format.
-`get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
+`get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible) <br> &#x1F534; JT - This has a slight implementation because of the 2 definitions for the same verb. We can maybe force the key as a parameter on the "dictionary" types?
 `find` | perform calculations to find something.
 `has`  | similar to exist.
 `exist` | return `::Bool` on whether an individual element exists inside the given collection object.
