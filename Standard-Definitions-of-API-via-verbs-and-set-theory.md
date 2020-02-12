@@ -52,7 +52,7 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `exist` | return `::Bool` on whether an individual element exists inside the given collection object.
 `list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
 `is`   | Open ended logic test returning `::Bool` based no the Noun and arguments.
-`show`   | Abstract show interface if no better description of visualization is available.
+`show`   | Abstract show interface if no better description of visualization is available.<br>&#x1F534; I would suggest: https://docs.julialang.org/en/v1/manual/types/#man-custom-pretty-printing-1
 `print`  | print to console.
 `describe` | more verbose description of a Noun or object, likely associated with output stream, default console.
 `length` | Return the number of elements in the collection
