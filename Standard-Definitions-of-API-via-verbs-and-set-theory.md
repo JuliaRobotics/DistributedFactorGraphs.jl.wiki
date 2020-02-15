@@ -103,6 +103,9 @@ iterators | The use of iterators and broadcasting
 `Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
+`Data`  | &#x1F534; Big data store weakly connected to the actual factor graph object.
+`Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.
+
 
 # **Adjective** (Special)
 
