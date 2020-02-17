@@ -22,7 +22,7 @@ This could result in calls such as:
 ```julia
 getBelief(::DFGVariable) # as a shorthand version of getVariableBelief
 ```
-### &#x1F534; Function argument ordering proposal
+### Function argument ordering proposal
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
 
 
