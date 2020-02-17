@@ -96,7 +96,7 @@ iterators | The use of iterators and broadcasting
 `Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
 `Clique` | A node in the tree representing a subset of variables and factors from the factor graph, adhering to the chordal Bayes net property. <br> &#x1F534; `Cliq` will be deprecated in favor of `Clique`.
 `Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
-`PPE`       | Parametric Point Estimates, a product derived the full marginal estimate of some variable. 
+`PPE`       | Parametric Point Estimates, a product derived from the full marginal estimate of some variable. 
 `Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
 `Neighbors` | Variables have factor neighbors andnvisa versa; while 2nd tier neighbors are of the same type, etc.
 `Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
