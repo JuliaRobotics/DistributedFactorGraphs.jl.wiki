@@ -89,6 +89,7 @@ iterators | The use of iterators and broadcasting
 `Marginal`  | The belief over specific dimensions only.
 `Belief`    | The probabilistic belief estimate (i.e. and approximate function) of a variable; might also imply measurement process belief is certain situations.
 `Estimate`  | DO NOT USE.  See `Belief`; note that `Estimate` does in no way refer to `PPE`.  For parametric estimates see `PPE` exclusively.
+`Points`    | Nonparametric points used to construct a `Belief`.
 `Solved`    | Whether a component contains numerical values following a successful solve action.
 `Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
 `SolveCount`  | Integer value indicating the number of solves that have been done on a specific solve key
