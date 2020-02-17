@@ -64,7 +64,7 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `execute*!` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `draw`   | 3D drawing / visualization, may include abstract visualization of graph topology.
-&#x1F534; | Functions such as `getSummary`, `getDuplicatedEmptyDFG`, `getAdjacencyMatrix` does not fit in 100% with existing definition of `get` as it does not access, but rather create/build. Do we maybe just use it as `summaryDFG`, `adjacencyMatrix` and `duplicateEmptyDFG`/`copyEmptyDFG`/`emptyDFG`, update `get` definition, use `build` from above, or a new verb such as `construct`/`make`/`create`. <br> JT-I like the constructor like approach of `summaryDFG`. <br> DF - I'd still push for using the correct (possibly new) verb.  Does `build` / `calc` / `generate` / `empty` and `copy` verbs not already partially fit some of these cases?
+&#x1F534; | Functions such as `getSummary`, `getDuplicatedEmptyDFG`, `getAdjacencyMatrix` does not fit in 100% with existing definition of `get` as it does not access, but rather create/build. Do we maybe just use it as `summaryDFG`, `adjacencyMatrix` and `duplicateEmptyDFG`/`copyEmptyDFG`/`emptyDFG`, update `get` definition, use `build` from above, or a new verb such as `construct`/`make`/`create`. <br> JT-I like the constructor like approach of `summaryDFG`. <br> DF - I'd still push for using the correct (possibly new) verb.  Does `build` / `calc` / `generate` / `empty` and `copy` verbs not already partially fit some of these cases?  <br> Missing `Noun`s such as `Summary`.
 `unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
 
 ### &#x1F534; Also possible (Using Base/Core Convention)
@@ -105,6 +105,7 @@ iterators | The use of iterators and broadcasting
 `User`  | A unique identifier for each user.
 `Data`  | &#x1F534; Big data store weakly connected to the actual factor graph object.
 `Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.
+`Summary` | &#x1F534; ?
 
 
 # **Adjective** (Special)
