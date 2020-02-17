@@ -1,4 +1,4 @@
-Copyright NavAbility (2020) - The contents of this page cannot be independently re-distributed without permission.
+Copyright NavAbility (2020) - The contents of this page cannot be re-distributed without permission.
 
 # Establishing The verbNoun Matrix
 
