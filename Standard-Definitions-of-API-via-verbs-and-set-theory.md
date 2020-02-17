@@ -1,3 +1,5 @@
+Copyright NavAbility (2020)
+
 # Establishing The verbNoun Matrix
 
 Functions are suggested with standard structure: 
