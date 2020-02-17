@@ -67,7 +67,7 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 &#x1F534; | Functions such as `getSummary`, `getDuplicatedEmptyDFG`, `getAdjacencyMatrix` does not fit in 100% with existing definition of `get` as it does not access, but rather create/build. Do we maybe just use it as `summaryDFG`, `adjacencyMatrix` and `duplicateEmptyDFG`/`copyEmptyDFG`/`emptyDFG`, update `get` definition, use `build` from above, or a new verb such as `construct`/`make`/`create`. <br> JT-I like the constructor like approach of `summaryDFG`. <br> DF - I'd still push for using the correct (possibly new) verb.  Do `build` / `calc` / `generate` / `empty` and `copy` verbs not already partially fit some of these cases?  <br> Missing `Noun`s such as `Summary`.
 `unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
 
-### &#x1F534; Also possible (Using Base/Core Convention)
+### Also possible (Using Base/Core Convention)
 
 Proposal   | getindex/setindex! and iterators, I like the syntax
 -----------|-------------------------------------------------------
