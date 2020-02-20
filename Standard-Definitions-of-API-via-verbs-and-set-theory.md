@@ -200,6 +200,7 @@ Can define standard verbs and nouns and populate the matrix between them as wher
 
 - [DFG #232: [API] request name changes timestamp / tags -> getTimestamp/getTags](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/232)
 - [DFG #182: Standardize graph CRUD API for update/merge/union](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182)
+- [DFG #315: setTimestamp](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/315)
 
 -------------------
 
