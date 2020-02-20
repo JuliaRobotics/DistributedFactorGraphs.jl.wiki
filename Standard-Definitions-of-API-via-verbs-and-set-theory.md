@@ -14,7 +14,7 @@ Exclamation [`!`] is optional at end of function to indicate---as is convention 
 
 Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is API v1.0 will be LTS.
 
-### Shortcut Naming via Multiple Dispatch
+## Shortcut Naming via Multiple Dispatch
 
 Whenever it is sensible to do so, one can use the type information of the argument to act as a Noun in the `verbNoun` definition, for example:
 ```julia
