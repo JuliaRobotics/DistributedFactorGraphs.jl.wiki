@@ -24,7 +24,7 @@ This could result in calls such as:
 ```julia
 getBelief(::DFGVariable) # as a shorthand version of getVariableBelief
 ```
-Sometimes it could even go as far as `verb(Noun)`, e.g.:
+Sometimes it could even go as far as `verb(Noun)` which is proper use of multiple dispatch, e.g.:
 ```julia
 list(::AbstractDFG)
 ```
