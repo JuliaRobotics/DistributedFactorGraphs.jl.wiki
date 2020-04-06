@@ -50,6 +50,7 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
 `deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object.
 `view` | Reserved. e.g. viewSubgraph. Like getindex, but returns a view into the parent instead of making a copy. <br> &#x1F534; DF, this is similar to a shallow copy, but maybe the verb can be used to emulate a shallow copy for DB cases that can only do deepcopy.  Also, CloudDFG object is already a view? Or, getSubgraphSummary (i.e. DataLevel0) is needed by the caller rather than a `view`. 
+&#x1F534; | Functions such as `getSummary`, `getDuplicatedEmptyDFG`, `getAdjacencyMatrix` does not fit in 100% with existing definition of `get` as it does not access, but rather create/build. Do we maybe just use it as `summaryDFG`, `adjacencyMatrix` and `duplicateEmptyDFG`/`copyEmptyDFG`/`emptyDFG`, update `get` definition, use `build` from above, or a new verb such as `construct`/`make`/`create`. <br> JT-I like the constructor like approach of `summaryDFG`. <br> DF - I'd still push for using the correct (possibly new) verb.  Do `build` / `calc` / `generate` / `empty` and `copy` verbs not already partially fit some of these cases?  <br> Missing `Noun`s such as `Summary`.
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
 `load`   | Load data from persistent storage, likely into some specialized data format.
@@ -71,7 +72,6 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 `execute*!` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `draw`   | 3D drawing / visualization, may include abstract visualization of graph topology.
-&#x1F534; | Functions such as `getSummary`, `getDuplicatedEmptyDFG`, `getAdjacencyMatrix` does not fit in 100% with existing definition of `get` as it does not access, but rather create/build. Do we maybe just use it as `summaryDFG`, `adjacencyMatrix` and `duplicateEmptyDFG`/`copyEmptyDFG`/`emptyDFG`, update `get` definition, use `build` from above, or a new verb such as `construct`/`make`/`create`. <br> JT-I like the constructor like approach of `summaryDFG`. <br> DF - I'd still push for using the correct (possibly new) verb.  Do `build` / `calc` / `generate` / `empty` and `copy` verbs not already partially fit some of these cases?  <br> Missing `Noun`s such as `Summary`.
 `unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
 
 ### Also possible (Using Base/Core Convention)
