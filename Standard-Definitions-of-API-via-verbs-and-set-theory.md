@@ -29,6 +29,10 @@ Sometimes it could even go as far as `verb(Noun)` which is proper use of multipl
 list(::AbstractDFG)
 ```
 
+### Shortcut vs `verbNoun(::NounType)` Policy
+
+Since Julia is a statically typed language, it is safe to use the shortcuts of `verb(::NounType)`:  As a general policy the decision was made to implement the logic inside the shortcut method definition and include a wrapper to the more verbose full `verbNoun[Noun|Adjective*][!]([::NounType|*])` should a user try guess that `verbNoun` interface.
+
 ### Function argument ordering proposal
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
 
