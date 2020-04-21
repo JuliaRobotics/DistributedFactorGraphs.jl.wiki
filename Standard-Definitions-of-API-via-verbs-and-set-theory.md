@@ -115,7 +115,7 @@ iterators | The use of iterators and broadcasting
 `Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
-`Data`  | &#x1F534; Big data store weakly connected to the actual factor graph object.
+`Data`  | Big data store weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
 `Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.
 `Summary` | &#x1F534; ?
 
@@ -141,6 +141,7 @@ iterators | The use of iterators and broadcasting
 `treeinit`  | Initialize variables using Bayes/junction tree derived from distributed factor graph.
 `solvable`  | &#x1F534; Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
 `solveKey`  | &#x1F534; Super-solves key, defaults to mmISAM `:default`, WIP :parametric
+`mimeType`  | Format in which data is stored similar to Internet use of mime definitions, most likely relates to `Data` (aka `BigData` blobs) -- e.g. `image/raw/rgb/672x376`.
 
 
 
