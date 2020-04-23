@@ -10,10 +10,6 @@ which will allow us to easily write far reaching documentation by separately def
 
 Exclamation [`!`] is optional at end of function to indicate---as is convention in Julia---that arguments might be updated (passed by reference) during the function call.
 
-**Please** edit and add definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.
-
-Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Idea is API v1.0 will be LTS.
-
 ## Shorthand Naming via Multiple Dispatch
 
 Whenever it is sensible to do so, one can use the type information of the argument to act as a Noun in the `verbNoun` definition, for example:
@@ -36,6 +32,9 @@ Since Julia is a statically typed language, it is safe to use the shortcuts of `
 ### Function argument ordering proposal
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
 
+**Please** edit and add definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.
+
+Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Once ratified, API v1.0 is intended to be an LTS specification.
 
 # **verb** (Action)
 
