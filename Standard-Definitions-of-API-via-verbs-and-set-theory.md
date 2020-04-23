@@ -73,7 +73,7 @@ Please open issues at Caesar or DFG to regarding the definitions here -- guideli
 `execute*!` | Perform specified task, likely a point of no return.
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `draw`   | 3D drawing / visualization, may include abstract visualization of graph topology.
-`unconditional` | Not subject to any conditions, except when you get your leg stuck between two rocks. 
+`unconditional` | Not subject to any conditions. 
 
 ### Also possible (Using Base/Core Convention)
 
