@@ -43,7 +43,7 @@ Please open issues at Caesar or DFG to regarding the definitions here -- guideli
 `push*[!]` | Reserved. (Similar to `add`, but other distributed cases likely)
 `set*!`  | set new memory location for field of struct (mutables).
 `update*!` | Update data at a given key if it exists, else `add`
-`merge*[!]`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated). &#x1F534; Does this create a third collection?  DF, think it depends on use of [!]
+`merge*[!]`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated). &#x1F534; Does this create a third collection?  DF, think it depends on use of [!]. Yes, [!] follows the standard julia style guide to overwrite the first collection.
 `union*[!]`  | Combine distinct data from two or more collections/containers/graph of the same (or similar) types into one collection/container/graph of the particular but most similar type.
 `join*[!]`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
 `clone`  | Reserved, no immediate use defined.
