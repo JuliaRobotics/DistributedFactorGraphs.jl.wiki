@@ -2,7 +2,7 @@ Copyright NavAbility (2020) - The contents of this page cannot be re-distributed
 
 # Establishing The verbNoun Matrix
 
-The DFG/Caesar SLAM API is devised from the Apollo Draper guidance computer interface method.  Functions follow (as far sensible) a standardized structure: 
+The DFG/Caesar SLAM API is devised from the Apollo Draper guidance computer interface method.  Functions follow a standardized structure:
 ```julia
 verbNoun[Noun|Adjective][!](::NounType[,..., defaults=defaults; kwargs=defaults])
 ```
