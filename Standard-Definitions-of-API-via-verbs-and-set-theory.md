@@ -2,9 +2,9 @@ Copyright NavAbility (2020) - The contents of this page cannot be re-distributed
 
 # Establishing The verbNoun Matrix
 
-Functions are suggested with standard structure: 
+The DFG/Caesar SLAM API is inherited from the Apollo Draper guidance computer interface method.  Functions follow (as far sensible) a standardized structure: 
 ```julia
-verbNoun[Noun|Adjective][!](args, defaults=defaults; kwargs=defaults)
+verbNoun[Noun|Adjective][!](args[..., defaults=defaults; kwargs=defaults])
 ```
 which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective`s are optional, and API is `camelCase`.  
 
