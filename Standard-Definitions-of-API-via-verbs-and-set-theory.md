@@ -90,6 +90,7 @@ iterators | The use of iterators and broadcasting
 `Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
 `Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
 `Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
+`Node`      | More abstract definition to represent either `DFG.Factor` or `DFG.Variable`.
 `Timestamp` | The best estimate of when an event occurred in real time.
 `Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
 `Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
@@ -113,6 +114,7 @@ iterators | The use of iterators and broadcasting
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
 `Data`  | Big data store weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
+`Entry` | More than one `Data` `Entry` can be maintained for each `Node` in the graph with unique `key` and `mimeType`.
 `Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.
 `Summary` | &#x1F534; ?
 
