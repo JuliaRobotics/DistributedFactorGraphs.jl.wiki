@@ -33,7 +33,7 @@ Since Julia is a statically typed language, it is safe to use the shortcuts of `
 ### Function argument ordering proposal
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
 
-Please open issues at Caesar or DFG to regarding the definitions here -- guidelines are they should each be short and exact.  API design follows from these definitions, so they need to be accurate.  Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Once ratified, API v1.0 is intended to be an LTS specification.
+Open issues at Caesar or DFG regarding the definitions here -- guidelines are that the definitions should be short, exact, and orthogonal to other verbs and Nouns as far possible.  API design follows from these definitions, so they need to be accurate.  Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Once ratified, API v1.0 is intended to be an LTS specification.
 
 # **verb** (Action)
 
