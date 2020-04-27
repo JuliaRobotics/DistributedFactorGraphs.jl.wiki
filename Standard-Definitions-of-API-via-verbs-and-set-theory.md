@@ -20,12 +20,13 @@ This could result in calls such as:
 ```julia
 getBelief(::DFGVariable) # as a shorthand version of getVariableBelief
 ```
-Sometimes it could even go as far as `verb(Noun)` which is proper use of multiple dispatch, e.g.:
+
+### Shorthand vs `verbNoun(...)` Policy
+
+Frequently we can simplify to `verb(Noun)` which is proper use of multiple dispatch, e.g.:
 ```julia
 list(::AbstractDFG)
 ```
-
-### Shorthand vs `verbNoun(...)` Policy
 
 Since Julia is a statically typed language, it is safe to use the shortcuts of `verb(::NounType...)`:  As a general policy the decision was made to implement the logic inside the shorthand method definition and include a wrapper to the more verbose full `verbNoun[Noun|Adjective*][!]([::NounType|*]...)` should a user try guess that `verbNoun` interface.
 
