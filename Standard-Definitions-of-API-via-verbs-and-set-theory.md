@@ -8,7 +8,7 @@ verbNoun[Noun|Adjective][!](::NounType[,..., defaults=defaults; kwargs=defaults]
 ```
 which will allow us to easily write far reaching documentation by separately defining what each of the `verb`s and `Noun`s mean, so the user can interpolate function meanings.  `Adjective`s are optional, and API is `camelCase`.  In fact, a shorthand is used via Julian multiple-dispatch, see below.
 
-Exclamation [`!`] is optional at end of function to indicate---as is convention in Julia---that arguments might be updated (passed by reference) during the function call.
+Exclamation [`!`] is optional at end of function to indicate---as is convention in Julia---that arguments might be updated by/during the function call (since pass by reference is standard in Julia).
 
 ## Shorthand Naming via Multiple Dispatch
 
