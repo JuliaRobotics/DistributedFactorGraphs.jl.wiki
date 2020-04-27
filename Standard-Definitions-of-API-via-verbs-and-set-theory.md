@@ -14,7 +14,7 @@ Exclamation [`!`] is optional at end of function to indicate---as is convention 
 
 Whenever it is sensible to do so, one can use the type information of the argument to act as a Noun in the `verbNoun` definition, for example:
 ```julia
-verbNoun(Noun::NounType, ...)
+verbNoun(::NounType, ...)
 ```
 This could result in calls such as: 
 ```julia
