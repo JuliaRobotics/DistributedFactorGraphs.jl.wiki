@@ -145,43 +145,10 @@ iterators | The use of iterators and broadcasting
 `solveKey`  | &#x1F534; Super-solves key, defaults to mmISAM `:default`, WIP :parametric
 `mimeType`  | Format in which data is stored similar to Internet use of mime definitions, most likely relates to `Data` (aka `BigData` blobs) -- e.g. `image/raw/rgb/672x376`.
 
+#### Deprecation of Struct Fields
 
+Has moved here: http://github.com/JuliaRobotics/IncrementalInference.jl/wiki/Coding-Templates#deprecate-struct-field
 
-### JT Proposal
-When working with a field of a structure directly (in the Caesar ecosystem). I prefer the dot notation with `get/setproperty[!]` overloaded if needed.
-- It is easier to read and clearer that you are working with a reference:
-    - `val1 = mytype.a[1]` 
-    - `mytype.a[1] = val1 + 1`
-    - compared to: 
-    - `vals = getA(mytype)`
-    - `val1 = vals[1]`
-    - `vals[1] = val1 + 1`
-      - DF, I don't mind that much on the user side, but is slightly easier to modify the package internal code if accessors are used, since old `verbNoun` can go through a deprecation cycle first.  JT - See code below as an example for deprecation cycle.
-- Autocomplete. I'm lazy and can't remember method names. 
-
-We do not have to fore one method as deprecation can just as easily be done with `get/setproperty[!]`. 
-
-```julia
-struct MyType
-  new::Int
-end
-
-Base.propertynames(x::MyType, private::Bool=false) = private ? (:old, :new) : (:new,)
-
-Base.getproperty(x::MyType,f::Symbol) = begin
-    if f == :old
-      @warn "old is deprecated, use new"
-      getfield(x, :new)
-    else
-      getfield(x,f)
-    end
-  end
-
-julia> MyType(5).old
-┌ Warning: old is deprecated, use new
-└ @ Main untitled-69d23f940d4201fb549f03efe37c8103:11
-5
-```
 
 Notes:
 - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `getSofttype<:InferenceVariable` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
