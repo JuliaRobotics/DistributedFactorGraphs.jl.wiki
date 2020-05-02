@@ -115,7 +115,9 @@ iterators | The use of iterators and broadcasting
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
 `Data`  | Big data store weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
+`BigData`  | &#x1F534; Discontinued, use `Data` Noun instead.
 `Entry` | More than one `Data` `Entry` can be maintained for each `Node` in the graph with unique `key` and `mimeType`.
+`Element` | &#x1F534; Please define, see [JuliaRobotics/DistributedFactorGraphs.jl#403](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/403).
 `Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.
 `Summary` | &#x1F534; ?
 
