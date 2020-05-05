@@ -30,6 +30,9 @@ Graff or ZMQ:
 # DB Version
 
 ```julia
+# To enable the Neo4j driver, import Neo4j.jl first
+using Neo4j
+using DistributedFactorGraphs
 # Neo4j-based DFG
 dfg = CloudGraphsDFG{NoSolverParams}("localhost", 7474, "neo4j", "test",
       "testUser", "testRobot", "testSession",
