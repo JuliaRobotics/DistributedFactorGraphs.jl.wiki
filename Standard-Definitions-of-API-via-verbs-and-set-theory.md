@@ -55,6 +55,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 &#x1F534; | Functions such as `getSummary`, `getDuplicatedEmptyDFG`, `getAdjacencyMatrix` does not fit in 100% with existing definition of `get` as it does not access, but rather create/build. Do we maybe just use it as `summaryDFG`, `adjacencyMatrix` and `duplicateEmptyDFG`/`copyEmptyDFG`/`emptyDFG`, update `get` definition, use `build` from above, or a new verb such as `construct`/`make`/`create`. <br> JT-I like the constructor like approach of `summaryDFG`. <br> DF - I'd still push for using the correct (possibly new) verb.  Do `build` / `calc` / `generate` / `empty` and `copy` verbs not already partially fit some of these cases?  <br> Missing `Noun`s such as `Summary`.
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
+`similar` | Duplicate or similar object (likely Adjective `Empty`), to be used in the same was as Julia base `similar`.
 `load`   | Load data from persistent storage, likely into some specialized data format.
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
