@@ -115,13 +115,12 @@ iterators | The use of iterators and broadcasting
 `Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
-`Data`  | Big data store weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
+`Data`  | Concept for a `Entry=>Blob` pair data store that is weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
+`Entry` | Part of an `Entry => Blob` data pair.  Multiple `Entry`s can be maintained for each `Node` in the graph as a unique key + meta info such as `MIME`, `description`, etc.
+`Blob` | Part of an `Entry => Blob` data pair, where `Blob` stores an immutable piece of data attached to whomever/whatever has the `Entry` record.
+`Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.  See [JuliaRobotics/DistributedFactorGraphs.jl#509](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/509)
 `BigData`  | &#x1F534; Discontinued, use `Data` Noun instead.
-`Entry` | More than one `Data` `Entry` can be maintained for each `Node` in the graph with unique `key` and `mimeType`.
-`Element` | &#x1F534; Please define, see [JuliaRobotics/DistributedFactorGraphs.jl#403](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/403).
-`Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.
 `Summary` | &#x1F534; ?
-
 
 # **Adjective** (Special)
 
@@ -177,6 +176,8 @@ Can define standard verbs and nouns and populate the matrix between them as wher
 - [DFG #182: Standardize graph CRUD API for update/merge/union](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182)
 - [DFG #315: setTimestamp](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/315)
 - [DFG #391: addDataEntry!](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/391)
+- [DFG #403: Entry or Element](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/403)
+- [DFG: #509: Smalldata as Blob-less](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/509)
 
 -------------------
 
