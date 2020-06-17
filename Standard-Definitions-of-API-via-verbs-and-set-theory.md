@@ -117,7 +117,7 @@ iterators | The use of iterators and broadcasting
 `User`  | A unique identifier for each user.
 `Data`  | Concept for a `Entry=>Blob` pair data store that is weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
 `Entry` | Part of an `Entry => Blob` data pair.  Multiple `Entry`s can be maintained for each `Node` in the graph as a unique key + meta info such as `MIME`, `description`, etc.
-`Blob` | Part of an `Entry => Blob` data pair, where `Blob` stores an immutable piece of data attached to whomever/whatever has the `Entry` record.
+`Blob` | Part of an `Entry => Blob` data pair, where `Blob` representes an immutable piece of data described by and retrieved from any store by whomever/whatever has the `Entry` record and authorized + bandwidth access.
 `Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.  See [JuliaRobotics/DistributedFactorGraphs.jl#509](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/509)
 `BigData`  | &#x1F534; Discontinued, use `Data` Noun instead.
 `Summary` | &#x1F534; ?
