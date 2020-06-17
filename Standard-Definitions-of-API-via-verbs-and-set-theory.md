@@ -27,7 +27,7 @@ list(::AbstractDFG) # or even in this particular case, akin to bash
 ls(::AbstractDFG)
 ```
 
-Since Julia is a statically typed language, it is safe to use the shortcuts of `verb[Noun|Adjective*][!](::NounType...)`.  As a general policy, the decision was made to implement the logic inside the shorthand method definition and include a `const` alias wrapper to the more verbose full `verbNoun[Noun|Adjective*][!]([::NounType|*]...)` should a user try guess the full `verbNoun` interface.
+Since Julia is a statically typed language, it is safe to use the shortcuts of `verb[Noun|Adjective*][!](::NounType...)`.  As a general policy, the decision was made to implement the logic inside the shorthand method definition; and then also include a `const` alias wrapper to the more verbose full `verbNoun[Noun|Adjective*][!]([::NounType|*]...)` definition for when a user tries to guess the full `verbNoun` interface.
 
 ### Function argument ordering proposal
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
