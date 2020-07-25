@@ -31,6 +31,12 @@ Since Julia is a statically typed language, it is safe to use the shortcuts of `
 
 A few examples for graph operations is pictorially shown [here in the docs](https://juliarobotics.org/DistributedFactorGraphs.jl/latest/ref_api/).
 
+### Special Case (Internal Variables/Functions)
+Underscore `_verb*` is a reserved convention for internal functions and variables 
+that may not necessarily be useful to a user who is not interested in the internal 
+developer aspects of the source code.  These functions, however, still follow
+the general *verbNoun* convention as far possible.
+
 ### Function argument ordering proposal
 See Julia documentation on [function argument ordering](https://docs.julialang.org/en/v1/manual/style-guide/index.html#Write-functions-with-argument-ordering-similar-to-Julia-Base-1)
 
