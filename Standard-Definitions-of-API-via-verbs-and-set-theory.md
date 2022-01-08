@@ -1,4 +1,4 @@
-Copyright NavAbility (2019-2021) - All rights reserved.
+Copyright NavAbility (2019-2022) - All rights reserved.
 
 # Establishing The verbNoun Matrix
 
@@ -118,7 +118,7 @@ iterators | The use of iterators and broadcasting
 `Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
 `Neighbors` | Variables have factor neighbors andnvisa versa; while 2nd tier neighbors are of the same type, etc.
 `Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
-`Softtype` <: InferenceVariable | Variables also have type information which helps describe the manifolds and domains on which the variable exist.  Softtypes are not always stringently enforced.
+`varType` <: InferenceVariable | Variables also have type information which helps describe the manifolds and domains on which the variable exist.  Softtypes are not always stringently enforced.
 `Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
 `Robot` | The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
