@@ -133,6 +133,7 @@ iterators | The use of iterators and broadcasting
 `BigData`  | &#x1F534; Discontinued, use `Data` Noun instead.
 `Summary` | &#x1F534; ?
 `Cache`   | &#x1F534; Designated operational memory that is likely used during computation or data retrieval, and likely relates to enhancing performance.  Cache will likely be copied/duplicated for multi-threading situations without the user being aware that has happened.  Cache is likely to have a defined scope which is defined by the solver code such that both performance and code versatility is achieved.
+`Packed`  | &#x1F534; Usually a defined type which also acts as a contraction for data interchange, e.g. PackedPose2Pose2.
 
 # **Adjective** (Special)
 
