@@ -83,6 +83,10 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `plot`   | 2D plots stacked together, such as top down XY, etc.
 `draw`   | 3D drawing / visualization, may include abstract visualization of graph topology.
 `unconditional` | Not subject to any conditions. 
+`pack`   | Serialization of object into a defined `Packed` structure.
+`parch`  | &#x1F534; Parching refers to drying/hollowing out the object to reduce its memory size to the bare minimum.
+`stash`  | &#x1F534; Storing data somewhere and in a format that the user understands, and likely pertains particularly to serialization of large factors where data blobs are stashed outside the persisted graph itself.
+`preamble` | &#x1F534; Action that occurs just once during create/make/build/generate steps.
 
 ### Also possible (Using Base/Core Convention)
 
@@ -128,6 +132,7 @@ iterators | The use of iterators and broadcasting
 `Smalldata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.  See [JuliaRobotics/DistributedFactorGraphs.jl#509](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/509)
 `BigData`  | &#x1F534; Discontinued, use `Data` Noun instead.
 `Summary` | &#x1F534; ?
+`Cache`   | &#x1F534; Designated operational memory that is likely used during computation or data retrieval, and likely relates to enhancing performance.  Cache will likely be copied/duplicated for multi-threading situations without the user being aware that has happened.  Cache is likely to have a defined scope which is defined by the solver code such that both performance and code versatility is achieved.
 
 # **Adjective** (Special)
 
