@@ -4,7 +4,7 @@ Copyright (c) 2024 NavAbility(TM) all rights reserved.
 
 Also see the data design: https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF
 
-# Suggested 4 `DataLevel`s:
+# Four `DataLevel`s:
 
 - `Skeleton Variable/Factor` [old design wiki](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/wiki/LightGraphs-Skeleton)
 - `Summary Variable/Factor`
