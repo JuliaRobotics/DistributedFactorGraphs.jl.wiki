@@ -7,7 +7,7 @@ Also see the data design: https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-D
 - Skeleton{Variable/Factor} [old design wiki](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/wiki/LightGraphs-Skeleton)
 - Summary{Variable/Factor}
 - DFG{Variable/Factor} (Legacy PackedVariable or PackedFactor)
-- Compute{Variable/Factor}
+- Compute{Variable/Factor} -- fully derivable from DFG{Variable/Factor} with preference for JuliaLang.
 
 # Execption To Standardized Data Levels
 
