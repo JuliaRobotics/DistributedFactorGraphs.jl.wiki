@@ -15,7 +15,7 @@ Also see the data design: https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-D
 
 Data level Skeleton, Summary, DFG are 99% consistent across all languages and serializations, but there are exceptions:
 
-## Lang-Minors-Performance-Majors (LMPM)
+## Lang-Minor-Performance-Majors (LMPM)
 
 - E.g. JuliaLang uses `label::Symbol` everywhere, Python uses `label: string` 
 
