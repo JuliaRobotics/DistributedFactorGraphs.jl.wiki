@@ -1,3 +1,5 @@
+Copyright (c) 2024 NavAbility(TM) all rights reserved.
+
 # Background
 
 Also see the data design: https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-Design-for-Caesar-RoME-IIF
