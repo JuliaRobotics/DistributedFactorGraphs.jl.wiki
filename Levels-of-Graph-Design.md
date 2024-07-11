@@ -4,8 +4,8 @@ Also see the data design: https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-D
 
 # Suggested 4 Graphing levels:
 
-- Skeleton{Variable/Factor} (read only) [design wiki](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/wiki/LightGraphs-Skeleton)
-- Summary{Variable/Factor} GraphsDFG/LightGraphsDFG/CloudGraphsDFG / etc.
+- Skeleton{Variable/Factor} [old design wiki](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/wiki/LightGraphs-Skeleton)
+- Summary{Variable/Factor}
 - DFG{Variable/Factor} (Legacy PackedVariable or PackedFactor)
 - Full{Variable/Factor}
 
