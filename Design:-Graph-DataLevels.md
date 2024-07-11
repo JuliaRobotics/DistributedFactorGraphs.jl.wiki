@@ -19,7 +19,7 @@ Data level Skeleton, Summary, DFG are 99% consistent across all languages and se
 
 - E.g. JuliaLang uses `label::Symbol` everywhere, vs. Python uses `label: string` everywhere
 
-## Satellites
+## Satellites (Dict vs. Vector/List)
 
 For performance per technology, GQL queries return vectors yet DFG internally use Dicts.  Special dispatches are needed to converge to dicts in the DFGs (aka SDKs)  to dicts keyed by label for:
 - BlobEntries
