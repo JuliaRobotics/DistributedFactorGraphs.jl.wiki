@@ -17,7 +17,7 @@ Data level Skeleton, Summary, DFG are 99% consistent across all languages and se
 
 ## Lang-Minor-Performance-Majors (LMPM)
 
-- E.g. JuliaLang uses `label::Symbol` everywhere, Python uses `label: string` 
+- E.g. JuliaLang uses `label::Symbol` everywhere, vs. Python uses `label: string` everywhere
 
 ## Satellites
 
