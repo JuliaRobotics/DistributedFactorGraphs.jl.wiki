@@ -9,7 +9,7 @@ Also see the data design: https://github.com/JuliaRobotics/Caesar.jl/wiki/Data-D
 - DFG{Variable/Factor} (Legacy PackedVariable or PackedFactor)
 - Compute{Variable/Factor} -- fully derivable from DFG{Variable/Factor} with preference for JuliaLang.
 
-# Execption To Standardized Data Levels
+# Execptions within Standardized `DataLevel`s across programming languages
 
 Data level Skeleton, Summary, DFG are 99% consistent across all languages and serializations, but there are exceptions:
 
