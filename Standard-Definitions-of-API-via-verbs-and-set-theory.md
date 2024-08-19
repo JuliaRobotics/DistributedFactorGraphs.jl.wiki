@@ -68,7 +68,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `find` | perform calculations to find something.
 `has`  | similar to exist.
 `exist` | return `::Bool` on whether an individual element exists inside the given collection object.
-`list` / `ls` / `lsf` | List the contents of an existing (composite) data container/object in an intelligent way.
+`list` / `ls` / `lsf` | List the labels of an existing (composite) data container/object in an intelligent way.
 `is`   | Open ended logic test returning `::Bool` based on the Noun and arguments.
 `show`   | Abstract show interface if no better description of visualization is available.<br>&#x1F534; I would suggest: https://docs.julialang.org/en/v1/manual/types/#man-custom-pretty-printing-1
 `print`  | print to console.
