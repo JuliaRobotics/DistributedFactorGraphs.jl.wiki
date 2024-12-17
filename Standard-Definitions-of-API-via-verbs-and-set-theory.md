@@ -64,6 +64,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
 `similar` | Duplicate or similar object (likely Adjective `Empty`), to be used in the same was as Julia base `similar`.
 `load`   | Load data from persistent storage, likely into some specialized data format.
+`save` | Save data to persistent storage, likely into some specialized data format.
 `get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
 `has`  | similar to exist.
