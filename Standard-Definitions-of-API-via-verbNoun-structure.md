@@ -58,10 +58,10 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `plot`       | Visualize data structure
 `pull*[!]`   | Asynchronous get. Returns event/future/promise.
 `push*[!]`   | Asynchronous add. Will fail if exists. Returns event/future/promise.
-`load`       | Load data from persistent storage (local or cloud in Blobstore/BlobEntry), likely into some specialized data format. No default.
-`save`       | Save data to persistent storage (local or cloud in Blobstore/BlobEntry), likely into some specialized data format. No default.
+`load`       | Load data from persistent storage (local or cloud in Blobstore/Blobentry). No default.
+`save`       | Save data to persistent storage (local or cloud in Blobstore/Blobentry). No default.
 `set*!`      | Set new memory location for field of struct (mutables only). Limited export. Overwrites always. Can remove children/dereference. (Strongest action. Be careful)
-`sync*!`     | Set and/or merge complex data structures. Flags: Keep Current/AcceptIncoming (Partial sync if given filters)  
+`sync*!`     | Set and/or merge complex data structures. Flags: Keep Current/AcceptIncoming (Can sync partial structures if given filters as input)  
 `show` <br> `print` <br> `display` | Prints various text representations of object
 `solve*!`    | Perform inference operations, either through stochastic or parametric means.
 `pack`       | Serialization of object into a defined `Packed` structure.
