@@ -42,20 +42,30 @@ See Julia documentation on [function argument ordering](https://docs.julialang.o
 
 Open issues at Caesar or DFG regarding the definitions here -- guidelines are that the definitions should be short, exact, and orthogonal to other verbs and Nouns as far possible.  API design follows from these definitions, so they need to be accurate.  Any mistakes or difficulties move to API v1.1 or even v2.0 if required.  Once ratified, API v1.0 is intended to be an LTS specification.
 
-# **verb** (Action)
+# **verb** (Action) DFG 1.0 READY
 
 `verb` | Definition
 -------|---------------------------------------------
-`add*[!]`  | Create new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add)
+`add*[!]`  | Create new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add) or return Typed error if already existing
 `append*[!]` |  Add to the end of collection `A` the elements of collection `B`.
-`push*[!]` | Reserved. (Similar to `add`, but other distributed cases likely)
-`set*!`  | set new memory location for field of struct (mutables).
-`update*!` | Update data at a given key if it exists, else `add`
-`merge*[!]`  | Construct a merged collection from the given collections. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (updated). &#x1F534; Does this create a third collection?  DF, think it depends on use of [!]. Yes, [!] follows the standard julia style guide to overwrite the first collection.
-`union*[!]`  | Combine distinct data from two or more collections/containers/graph of the same (or similar) types into one collection/container/graph of the particular but most similar type.
-`join*[!]`   | Join two or more of the same type T objects (regardless of value) together and return new memory result of the same type T.
+`pull*[!]` | Asynchronous get. Returns event/future/promise.
+`push*[!]` | Asynchronous add. Will fail if exists. Returns event/future/promise.
+`set*!`  | set new memory location for field of struct (mutables). Limited export. Overwrites always. Can remove children/dereference. (Strongest action. Be careful)
+`update*!` | No current use. Reserved for future use. See merge/push/set (limited).
+`merge*[!]`  | Construct a merged collection from the given collections. Has to be collections or fails. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (Julia Convention) (aka Git Accept Incoming Change).
+`union*[!]`  | Dispatch JuliaCore Union.
+`join*[!]`   | Reserved, no immediate use defined.
 `clone`  | Reserved, no immediate use defined.
-`duplicate` | Reserved, like to be used for shorttape, longtape duplication roles.
+`duplicate` | Not in use.
+`get`   | Accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible) or Typed error if does not exist
+`load`   | Load data from persistent storage (local or cloud in Blobstore/BlobEntry), likely into some specialized data format. No default.
+`save` | Save data to persistent storage (local or cloud in Blobstore/BlobEntry), likely into some specialized data format. No default.
+
+
+# **verb** (Action) -- Debate remaining
+
+`verb` | Definition
+-------|---------------------------------------------
 `copy`   | Create a shallow copy of an object: the outer structure is copied, but not all internal values.
 `deepcopy` | Create a deep copy of an object: everything is copied recursively, resulting in a fully independent object.
 `view` | Reserved. e.g. viewSubgraph. Like getindex, but returns a view into the parent instead of making a copy. <br> &#x1F534; DF, this is similar to a shallow copy, but maybe the verb can be used to emulate a shallow copy for DB cases that can only do deepcopy.  Also, CloudDFG object is already a view? Or, getSubgraphSummary (i.e. DataLevel0) is needed by the caller rather than a `view`. 
@@ -63,9 +73,6 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `build` | Build a structure from readily available data, likely involving symbolic operations and little numerical calculations.
 `generate` | Generate a structure, likely not using (or requiring) too much other data; and likely does not require any persisted state beyond the generation logic itself.
 `similar` | Duplicate or similar object (likely Adjective `Empty`), to be used in the same was as Julia base `similar`.
-`load`   | Load data from persistent storage, likely into some specialized data format.
-`save` | Save data to persistent storage, likely into some specialized data format.
-`get`   | accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible)
 `find` | perform calculations to find something.
 `has`  | similar to exist.
 `exist` | return `::Bool` on whether an individual element exists inside the given collection object.
