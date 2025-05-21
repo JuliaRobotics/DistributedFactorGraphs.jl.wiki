@@ -66,18 +66,11 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `sync*!`  | Set and/or merge complex data structures. Flags: Keep Current/AcceptIncoming (Partial sync if given filters)  
 `show` <br> `print` <br> `display` | Prints various text representations of object
 `solve*!`  | Perform inference operations, either through stochastic or parametric means.
+`pack`   | Serialization of object into a defined `Packed` structure.
+`unpack` | Deserialization of object from a defined `Packed` structure to original structure.
 `tally`  | Calculates value of countable field (ex. number of solves completed) 
 `union*[!]` | Dispatches JuliaCore union.
 
-# **verb** (Action) -- Debate remaining
-
-`verb` | Definition
--------|--------------------------------------------- 
-`unconditional` | Not subject to any conditions. 
-`pack`   | Serialization of object into a defined `Packed` structure.
-`parch`  | &#x1F534; Parching refers to drying/hollowing out the object to reduce its memory size to the bare minimum.
-`stash`  | &#x1F534; Storing data somewhere and in a format that the user understands, and likely pertains particularly to serialization of large factors where data blobs are stashed outside the persisted graph itself.
-`preamble` | &#x1F534; Action that occurs just once during create/make/build/generate steps.
 
 # **verb** (Action) -- Reserved with no current use
 
@@ -88,57 +81,46 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `update*!` | 
 `view` | 
 `join*[!]` | 
-`accumulate*[!]` | *Check accumulateFactorMeans ?
+`accumulate*[!]` | *Check accumulateFactorMeans
 `execute*!` | 
-`draw` |
+`draw` | *See [Issue 1132](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/1132)
+`parch`  | 
 
-
-### Also possible (Using Base/Core Convention)
-
-Proposal   | getindex/setindex! and iterators, I like the syntax
------------|-------------------------------------------------------
-`getindex` | Retrieve the value(s) stored at the given key or index within a collection. The syntax a[i,j,...] is converted by the compiler to getindex(a, i, j, ...).
-`setindex!` | Store the given value at the given key or index within a collection. The syntax a[i,j,...] = x is converted by the compiler to (setindex!(a, x, i, j, ...); x).
-iterators | The use of iterators and broadcasting
 
 # **Noun** (Object)
 
 `Noun`      | Definition
 ------------|---------------------------------------------
-`Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
-`State`     | ---
-`Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
-`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
-`Node`      | More abstract definition to represent either `DFG.Factor` or `DFG.Variable`.
-`Timestamp` | The best estimate of when an event occurred in real time.
-`Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
-`Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
-`Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
-`Marginal`  | The belief over specific dimensions only.
 `Belief`    | The probabilistic belief estimate (i.e. and approximate function) of a variable; might also imply measurement process belief is certain situations.
-`Estimate`  | DO NOT USE.  See `Belief`; note that `Estimate` does in no way refer to `PPE`.  For parametric estimates see `PPE` exclusively.
-`Points`    | Nonparametric points used to construct a `Belief`.
-`Solved`    | Whether a component contains numerical values following a successful solve action.
-`Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
-`SolveCount`  | Change this name. Integer value indicating the number of solves that have been done on a specific solve key
-`Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
-`Clique` | A node in the tree representing a subset of variables and factors from the factor graph, adhering to the chordal Bayes net property. <br> &#x1F534; `Cliq` will be deprecated in favor of `Clique`.
-`Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
-`PPE`       | Parametric Point Estimates, a product derived from the full marginal estimate of some variable. 
-`Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
-`Neighbors` | Variables have factor neighbors and vice versa; while 2nd tier neighbors are of the same type, etc.
+`Blobentry` | Part of `Blobentry => Blob` data pair. Reference and metadata used to retrieve Blobs/ slices of Blobs from Blobstore. Variables/factors can contain multiple entries with each entry given a unique key + meta info such as `MIME`, `description`, etc.
+`Blob` | Part of `Blobentry => Blob` data pair. `Blob` is an immutable large piece of data.
+`Clique` | A node in the tree representing a subset of variables and factors from the factor graph, adhering to the chordal Bayes net property.
+`Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
+`Graph`     | Factor graph object.
+`Neighbors` | Returns Variables or Factors connected to input. Variables have factor neighbors and vice versa; while 2nd tier neighbors are of the same type, etc.
+`Neighborhood` | List of neighboring variables/factors for a given depth
+`Metadata` | Storage for a couple of bytes directly in the graph. Use with caution and keep it small and simple.
+`Packed`  | Internal use noun for serialization, e.g. PackedPose2Pose2.
 `Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
+`Points`    | Nonparametric points used to construct a `Belief`.
+`State`     | Fields and collections that describe a variable/factor state 
+`Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
+`Solves`  | Integer value indicating the number of solves that have been done on a specific solve key
+`Tags`      | Additional “meta-labels” helping to describe, index, group, or organize information, for example LANDMARK, or POSE.
+`Timestamp` | The best estimate of when an event occurred in real time.
+`Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
+`Label`     | A single identifier that is unique within a collection
 `varType` <: InferenceVariable | Variables also have type information which helps describe the manifolds and domains on which the variable exist.  Softtypes are not always stringently enforced.
-`Session` | Remove. Not in use. A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
-`Robot` | Remove. Not in use. The unique identifier for each robot or device used.
-`User`  | A unique identifier for each user.
-`Blobentry` | Part of an `Entry => Blob` data pair.  Multiple `Entry`s can be maintained for each `Node` in the graph as a unique key + meta info such as `MIME`, `description`, etc.
-`Blob` | Part of an `Entry => Blob` data pair, where `Blob` represents an immutable piece of data described by and retrieved from any store by whomever/whatever has the `Entry` record and authorized + bandwidth access.
-`Metadata` | &#x1F534; Pollutes the graph, but a convenient way to store a couple of bytes directly in the graph.  Use this with caution and keep it small and simple.  See [JuliaRobotics/DistributedFactorGraphs.jl#509](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/509)
-`BigData`  | &#x1F534; Discontinued, use `Data` Noun instead.
-`Summary` | &#x1F534; ?
-`Cache`   | &#x1F534; Designated operational memory that is likely used during computation or data retrieval, and likely relates to enhancing performance.  Cache will likely be copied/duplicated for multi-threading situations without the user being aware that has happened.  Cache is likely to have a defined scope which is defined by the solver code such that both performance and code versatility is achieved.
-`Packed`  | &#x1F534; Usually a defined type which also acts as a contraction for data interchange, e.g. PackedPose2Pose2.
+`Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
+
+# **Noun** (Object) -- Open Issues
+
+`Noun` | Issue
+-------|---------------------------------------------
+`PPE`  | *See [#1133](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/1133)
+`Estimate`  |
+`Data` | *See [#1121](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/1121)
+
 
 # **Adjective** (Special)
 
@@ -153,15 +135,16 @@ iterators | The use of iterators and broadcasting
 `Modes`     |
 `Modes`     | 
 `Order`     |
+`Initialized` | Whether a data element has numerical values which are ready to be used by either calc or solve actions.
+`Marginalized` | Whether a component should be used or treated as marginalized (i.e. frozen) for solve actions.
+`Marginal`  | The belief over specific dimensions only.
 
 # Common Keyword-arguments
 
 `keyword`   | Definition
 ------------|---------------------------------------------
-`tags`      | Metadata representing tags that help annotate a Noun object.
 `graphinit` | Initialize variables (maybe factors too) using distributed factor graph object.
 `treeinit`  | Initialize variables using Bayes/junction tree derived from distributed factor graph.
-`solvable`  | &#x1F534; Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
 `solveKey`  | &#x1F534; Super-solves key, defaults to mmISAM `:default`, WIP :parametric
 `mimeType`  | Format in which data is stored similar to Internet use of mime definitions, most likely relates to `Data` (aka `BigData` blobs) -- e.g. `image/raw/rgb/672x376`.
 
