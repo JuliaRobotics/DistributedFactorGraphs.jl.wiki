@@ -109,6 +109,7 @@ iterators | The use of iterators and broadcasting
 `Noun`      | Definition
 ------------|---------------------------------------------
 `Label`     | A single identifier that is unique within each user, robot, and session combination -- but not necessarily unique across session, robots, or users.
+`State`     | ---
 `Variable`  | A group of free dimensions representing the parameters or decision values that must be assigned during inference, and are only defined by their connected factors (dependence) and the mixed-manifold domain over which the values can exist; the values should be assumed as parameters that are used to produce an approximate function which represents the estimated belief (probability density/distribution).
 `Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other, along with a stochastic uncertainty model, through connectedness in the factor graph.  Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process.  Factors can be n-ary (implying only relative data) or a prior (see Prior).
 `Node`      | More abstract definition to represent either `DFG.Factor` or `DFG.Variable`.
@@ -122,17 +123,17 @@ iterators | The use of iterators and broadcasting
 `Points`    | Nonparametric points used to construct a `Belief`.
 `Solved`    | Whether a component contains numerical values following a successful solve action.
 `Solvable`  | Integer value used to mark whether certain computations (verb actions) such as `solve` can be performed; also note this is used as inequality test for all values larger than 0, or 1, etc.
-`SolveCount`  | Integer value indicating the number of solves that have been done on a specific solve key
+`SolveCount`  | Change this name. Integer value indicating the number of solves that have been done on a specific solve key
 `Tree`      | A symbolic refactoring of a factor graph object as cliques in an a cyclic graphical structure (also stored as nodes and edges).
 `Clique` | A node in the tree representing a subset of variables and factors from the factor graph, adhering to the chordal Bayes net property. <br> &#x1F534; `Cliq` will be deprecated in favor of `Clique`.
 `Graph`     | Generally referring to a factor graph object, likely a DistributedFactorGraph.jl container type.
 `PPE`       | Parametric Point Estimates, a product derived from the full marginal estimate of some variable. 
 `Statistics`/`Stats` | Higher level abstraction of stochastic values, including variables or factors, likely used for analysis or verification purposes.
-`Neighbors` | Variables have factor neighbors andnvisa versa; while 2nd tier neighbors are of the same type, etc.
+`Neighbors` | Variables have factor neighbors and vice versa; while 2nd tier neighbors are of the same type, etc.
 `Prior`/`Priors` | Unary factors, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so called absolute data about a variable.  
 `varType` <: InferenceVariable | Variables also have type information which helps describe the manifolds and domains on which the variable exist.  Softtypes are not always stringently enforced.
-`Session` | A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
-`Robot` | The unique identifier for each robot or device used.
+`Session` | Remove. Not in use. A unique name for each sequence of variables and factors (along with metadata) that constitute one session/run of a robot or device.
+`Robot` | Remove. Not in use. The unique identifier for each robot or device used.
 `User`  | A unique identifier for each user.
 `Data`  | Concept for a `Entry=>Blob` pair data store that is weakly connected to the actual factor graph object -- i.e. separate store that can be synchronized at user convenience.
 `Entry` | Part of an `Entry => Blob` data pair.  Multiple `Entry`s can be maintained for each `Node` in the graph as a unique key + meta info such as `MIME`, `description`, etc.
