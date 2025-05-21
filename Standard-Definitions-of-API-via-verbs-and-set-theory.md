@@ -48,18 +48,18 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 -------|---------------------------------------------
 `add*[!]`  | Create new data to an existing data structure, similar to `push`. <br> add the value at a given key if it doesn't exist (strict add) or return Typed error if already existing
 `append*[!]` |  Add to the end of collection `A` the elements of collection `B`.
-`pull*[!]` | Asynchronous get. Returns event/future/promise.
-`push*[!]` | Asynchronous add. Will fail if exists. Returns event/future/promise.
-`set*!`  | set new memory location for field of struct (mutables). Limited export. Overwrites always. Can remove children/dereference. (Strongest action. Be careful)
-`update*!` | No current use. Reserved for future use. See merge/push/set (limited).
-`merge*[!]`  | Construct a merged collection from the given collections. Has to be collections or fails. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (Julia Convention) (aka Git Accept Incoming Change).
-`union*[!]`  | Dispatch JuliaCore Union.
-`join*[!]`   | Reserved, no immediate use defined.
 `clone`  | Reserved, no immediate use defined.
 `duplicate` | Not in use.
 `get`   | Accessor to get memory for field of struct. <br> Return the value stored for the given key (by reference if possible) or Typed error if does not exist
+`join*[!]`   | Reserved, no immediate use defined.
+`merge*[!]`  | Construct a merged collection from the given collections. Has to be collections or fails. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (Julia Convention) (aka Git Accept Incoming Change).
+`pull*[!]` | Asynchronous get. Returns event/future/promise.
+`push*[!]` | Asynchronous add. Will fail if exists. Returns event/future/promise.
 `load`   | Load data from persistent storage (local or cloud in Blobstore/BlobEntry), likely into some specialized data format. No default.
 `save` | Save data to persistent storage (local or cloud in Blobstore/BlobEntry), likely into some specialized data format. No default.
+`set*!`  | set new memory location for field of struct (mutables). Limited export. Overwrites always. Can remove children/dereference. (Strongest action. Be careful)
+`update*!` | No current use. Reserved for future use. See merge/push/set (limited).
+`union*[!]`  | Dispatch JuliaCore Union.
 
 
 # **verb** (Action) -- Debate remaining
