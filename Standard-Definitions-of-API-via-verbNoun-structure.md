@@ -48,7 +48,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `append*[!]` | Add to the end of collection `A` the elements of collection `B`.
 `build`      | Construct a structure from inputs and available data.
 `calc`       | Return a result from numerical calculations
-`delete*!`   | Remove key [and data] at a given key if it exist. Return tuple (number of nodes, number of edges) deleted.
+`delete*!`   | Remove key [and data] at a given key if it exist. Return number of nodes deleted.
 `empty*!`    | Remove all elements from a collection.
 `get`        | Access memory for field of struct. <br> Return the value stored for the given key (by reference if possible) or Typed error if does not exist
 `generate`   | Construct a structure from pre-defined generation logic with minimal input.
