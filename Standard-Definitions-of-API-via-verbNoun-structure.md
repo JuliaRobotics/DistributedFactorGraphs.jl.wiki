@@ -54,7 +54,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `generate`   | Construct a structure from pre-defined generation logic with minimal input.
 `has`        | Return `::Bool` on whether given individual element exists inside the given collection object.
 `list` <br> `ls` <br> `lsf` | List the labels of an existing (composite) data container/object. <br>listvariables shorthand <br>listfactors shorthand
-`merge*[!]`  | Construct a merged collection from the given collections. Has to be collections or fails. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (Julia Convention) (aka Git Accept Incoming Change). Returns tuple (number of nodes, number of edges) added/changed.
+`merge*[!]`  | Construct a merged collection from the given collections. Has to be collections or fails. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (Julia Convention) (aka Git Accept Incoming Change). Returns number of nodes added/changed.
 `plot`       | Visualize data structure
 `pull*[!]`   | Asynchronous get. Returns event/future/promise.
 `push*[!]`   | Asynchronous add. Will fail if exists. Returns event/future/promise.
