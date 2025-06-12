@@ -101,6 +101,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `Metadata`  | Storage for a couple of bytes directly in the graph. Use with caution and keep it small and simple.
 `Neighbors` | List of Variables or Factors connected to input. Variables have factor neighbors and vice versa; while 2nd tier neighbors are of the same type, etc.
 `Neighborhood` | List of neighboring variables/factors for a given depth.
+`Observation` |
 `Packed`    | Internal use noun for serialization, e.g. PackedPose2Pose2.
 `Prior`     | Unary factor, that is with only a single variable edge — Algebraic significance is these factors are the only allowable way to introduce so-called absolute data about a variable.  
 `Points`    | Nonparametric points used to construct a `Belief`.
