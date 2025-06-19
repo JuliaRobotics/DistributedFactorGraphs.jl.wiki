@@ -96,7 +96,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `Blobstore` | Collection of Blobs.
 `Clique`    | Node of Bayes Tree that represents a subset of variables and factors adhering to the chordal Bayes Net property.
 `Factor`    | Algebraic structure (i.e. functions) that models how different variables are related to each other with a stochastic uncertainty model. Factors can also depend on internal parameters which can be solved iteratively through a separate “inverse” inference process. Factors can be n-ary (implying only relative data) or a prior (see Prior).
-`Graph`     | Factor graph object.
+`Factorgraph`/`Graph`     | Factor graph object.
 `Label`     | A single identifier that is unique within a collection
 `Metadata`  | Storage for a couple of bytes directly in the graph. Use with caution and keep it small and simple.
 `Neighbors` | List of Variables or Factors connected to input. Variables have factor neighbors and vice versa; while 2nd tier neighbors are of the same type, etc.
