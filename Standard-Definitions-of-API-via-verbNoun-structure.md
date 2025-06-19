@@ -50,8 +50,8 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 `calc`       | Return a result from numerical calculations
 `delete*!`   | Remove key [and data] at a given key if it exist. Return number of nodes deleted.
 `empty*!`    | Remove all elements from a collection.
-`get`        | Access memory for field of struct. <br> Return the value stored for the given key (by reference if possible) or Typed error if does not exist
-`generate`   | Construct a structure from pre-defined generation logic with minimal input.
+`get`        | Get from data source or access memory for objects and fields while invoking minimal compute. <br> Return the value stored for the given key (by reference if possible) or Typed error if does not exist
+`generate`   | Construct a structure from pre-defined generation logic with no or minimal input, may also occur without access to data sources.
 `has`        | Return `::Bool` on whether given individual element exists inside the given collection object.
 `list` <br> `ls` <br> `lsf` | List the labels of an existing (composite) data container/object. <br>listvariables shorthand <br>listfactors shorthand
 `merge*[!]`  | Construct a merged collection from the given collections. Has to be collections or fails. If the same key is present in another collection, the value for that key will be the value it has in the last collection listed (Julia Convention) (aka Git Accept Incoming Change). Returns number of nodes added/changed.
