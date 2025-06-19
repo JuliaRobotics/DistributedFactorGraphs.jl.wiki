@@ -152,7 +152,7 @@ Open issues at Caesar or DFG regarding the definitions here -- guidelines are th
 Notes:
 - getSofttype returns Symbol, other drivers return full type -- &#x1F534; DF, this is obsolete and should be dropped in favor of just the `getSofttype<:InferenceVariable` as hydrated object -- see [DFG#237](https://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/237).
 
-# References
+# References (incomplete, TODO)
 
 - [DFG #232: [API] request name changes timestamp / tags -> getTimestamp/getTags](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/232)
 - [DFG #182: Standardize graph CRUD API for update/merge/union](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/182)
@@ -160,3 +160,4 @@ Notes:
 - [DFG #391: addDataEntry!](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/391)
 - [DFG #403: Entry or Element](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/403)
 - [DFG: #509: Smalldata as Blob-less](http://github.com/JuliaRobotics/DistributedFactorGraphs.jl/issues/509)
+- [SDK.rs #108: proper use of list](https://github.com/NavAbility/NavAbilitySDK.rs/issues/118#issuecomment-2988514003)
